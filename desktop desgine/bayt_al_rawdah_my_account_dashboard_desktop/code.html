@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary":"#ffffff","surface-bright":"#fcf9f4","error":"#ba1a1a","primary-fixed-dim":"#c8c6c5","tertiary":"#010100","tertiary-fixed":"#e9e2d6","secondary":"#755a23","on-tertiary-fixed":"#1e1b14","on-surface":"#1c1c19","inverse-primary":"#c8c6c5","on-tertiary-container":"#89847a","tertiary-container":"#1e1c15","tertiary-fixed-dim":"#ccc6ba","surface-dim":"#dcdad5","surface-variant":"#e5e2dd","on-tertiary-fixed-variant":"#4a463e","on-background":"#1c1c19","surface-container-low":"#f6f3ee","surface-container-high":"#ebe8e3","inverse-on-surface":"#f3f0eb","primary-container":"#1c1c1c","background":"#fcf9f4","on-secondary-fixed":"#271900","error-container":"#ffdad6","outline-variant":"#c4c7c7","on-secondary-fixed-variant":"#5b430d","surface-container-highest":"#e5e2dd","on-primary-fixed":"#1b1b1b","surface-container":"#f0ede9","surface":"#fcf9f4","on-surface-variant":"#444748","on-error":"#ffffff","on-primary":"#ffffff","secondary-fixed-dim":"#e6c180","inverse-surface":"#31302d","on-primary-container":"#858484","secondary-container":"#fed894","on-error-container":"#93000a","primary":"#010101","primary-fixed":"#e5e2e1","on-secondary":"#ffffff","on-secondary-container":"#785c26","surface-tint":"#5f5e5e","secondary-fixed":"#ffdea6","on-primary-fixed-variant":"#474746","outline":"#747878","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-desktop":"3.5rem","space-lg":"1.5rem","space-xl":"2.5rem","space-md":"1rem","gutter":"1rem","gutter-tablet":"1.5rem","margin-tablet":"2rem","space-xs":"0.25rem","margin":"1rem","gutter-desktop":"2rem","space-sm":"0.5rem"},"fontFamily":{"headline-md":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"display-lg":["Playfair Display"],"headline-lg":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"price-md":["Plus Jakarta Sans"],"price-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"]},"fontSize":{"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"price-md":["15px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"600"}],"price-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"label-md":["11px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-secondary text-on-secondary py-1.5 px-4 text-center font-label-md text-label-md tracking-wider uppercase flex items-center justify-center gap-2"><span class="material-symbols-outlined text-xs">arrow_back_ios_new</span><span>COMPLIMENTARY AIR DISPATCH ACROSS INDIA ABOVE ₹999 • TRY-BEFORE-YOU-OPEN SEALED VIAL INCLUDED • CONCIERGE: +91 98765 43210</span><span class="material-symbols-outlined text-xs">arrow_back_ios_new</span></div><div class="h-28 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col justify-center"><div class="flex items-center justify-between py-2"><div class="flex items-center gap-6"><button class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-base">language</span><span>₹ INR</span><span class="material-symbols-outlined text-xs">expand_more</span></button><button class="flex items-center gap-2 text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-lg">search</span><span class="font-label-md text-label-md hidden sm:inline tracking-wider uppercase">Search Olfactory Library</span></button></div><div class="text-center"><a class="block group" data-path="home" href="#"><span class="font-headline-lg text-headline-lg tracking-tight uppercase text-primary block leading-none">BAYT AL RAWDAH</span><span class="font-label-md text-label-md tracking-[0.25em] text-secondary uppercase block mt-1">Maison De Haute Parfumerie</span></a></div><div class="flex items-center gap-6 justify-end"><a class="relative text-on-surface-variant hover:text-on-surface transition-colors flex items-center" data-path="wishlist" href="#"><span class="material-symbols-outlined text-xl">favorite</span><span class="absolute -top-1.5 -right-2 bg-secondary text-on-secondary font-label-md text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span></a><a class="relative text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2.5" data-path="cart" href="#"><div class="relative"><span class="material-symbols-outlined text-xl">shopping_bag</span><span class="absolute -top-1.5 -right-2 bg-primary text-on-primary font-label-md text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span></div><div class="hidden xl:flex flex-col text-left"><span class="font-label-md text-[10px] uppercase text-on-surface-variant leading-none">Bag</span><span class="font-price-md text-body-sm text-primary font-semibold leading-tight">₹18,400</span></div></a><div class="flex items-center gap-3 pl-4 border-l border-surface-variant"><div class="text-right hidden lg:block"><span class="block font-label-md text-label-md uppercase text-on-surface-variant leading-none">Patron Concierge</span><span class="block font-body-sm text-body-sm font-semibold text-primary leading-tight mt-0.5">Aarav S.</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-sm ring-1 ring-secondary/20" src="https://lh3.googleusercontent.com/aida/ALJJyrCBnVjVsOlETnMUuZpuutOWktfRdFy8Yk-6bmlHpqyjLPg2TVNJT69WUYDmNQ7Ee4H1j8Z4_lXNHWMJjHQ52Ps9y2BdOfqpfRiyO2hCHoT1awADfmUgnhUTlh_nJp5t-X1q6wrOsT_SSq9ltLLElkrtHhyvhnPUIhzhCekt9FpV3mLw8g7PVUwVW9So6eQz_nGE0r9woj-aGKBDGD1IyUiLaCPCK364GJ7vPRyQ8PJ9VA"/></div></div></div><nav class="flex items-center justify-center gap-10 pt-1 pb-2 border-t border-surface-container-high" data-active-classes="text-primary border-b-2 border-secondary font-semibold"><a class="font-label-lg text-label-lg tracking-wider uppercase text-on-surface-variant hover:text-on-surface py-1 transition-colors" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg tracking-wider uppercase text-on-surface-variant hover:text-on-surface py-1 transition-colors" data-path="collections-extraits" href="#">Collections &amp; Extraits</a><a class="font-label-lg text-label-lg tracking-wider uppercase text-on-surface-variant hover:text-on-surface py-1 transition-colors" data-path="bespoke-attars" href="#">Bespoke Attars</a><a class="font-label-lg text-label-lg tracking-wider uppercase text-on-surface-variant hover:text-on-surface py-1 transition-colors" data-path="scent-discovery-quiz" href="#">Scent Discovery Quiz</a><a class="font-label-lg text-label-lg tracking-wider uppercase text-on-surface-variant hover:text-on-surface py-1 transition-colors" data-path="the-maison-heritage" href="#">The Maison Heritage</a></nav></div></header><main class="w-full pt-36 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow -->
+<div class="relative w-full max-w-7xl mx-auto px-6 lg:px-12 pb-24">
+<div class="absolute -top-12 right-1/4 w-96 h-96 bg-secondary/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-1/2 left-4 w-72 h-72 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Sub-navigation & Telemetry Status Breadcrumb -->
+<div class="py-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-md text-label-md tracking-[0.22em] text-secondary uppercase font-semibold">
+          Patron Sanctuary • Consignments &amp; Telemetry
+        </span>
+<span class="text-outline-variant font-label-md text-label-md">/</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Dossier #9842</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-secondary">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
+          Vault Authentication: Encrypted • 256-Bit
+        </span>
+</div>
+</div>
+<!-- Dossier Tabs Strip -->
+<div class="w-full bg-surface-container-low rounded-xl p-1.5 shadow-sm mb-8 overflow-x-auto">
+<div class="flex items-center gap-1.5 min-w-max">
+<button class="px-5 py-2.5 rounded-lg bg-surface font-title-md text-title-md text-primary shadow-sm flex items-center gap-2 transition-all">
+<span class="material-symbols-outlined text-lg text-secondary">grid_view</span>
+<span>Overview</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg hover:bg-surface/60 font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+<span>My Orders</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high font-label-md text-label-md text-primary font-semibold">3</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg hover:bg-surface/60 font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">home_pin</span>
+<span>Saved Havens</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg hover:bg-surface/60 font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+<span>Private Reserve Wishlist</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md font-bold">5</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg hover:bg-surface/60 font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">psychology</span>
+<span>Olfactory Harmonic</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg hover:bg-surface/60 font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">support_agent</span>
+<span>Patron Concierge</span>
+</button>
+</div>
+</div>
+<!-- Patron Dossier & Tier Header Card -->
+<div class="relative bg-surface-container-lowest rounded-xl shadow-md p-6 sm:p-8 lg:p-10 mb-10 overflow-hidden">
+<!-- Decorative background filigree graphic -->
+<div class="absolute right-0 top-0 w-80 h-80 opacity-5 pointer-events-none translate-x-12 -translate-y-12">
+<svg class="w-full h-full text-primary" fill="none" stroke="currentColor" viewbox="0 0 200 200">
+<circle cx="100" cy="100" r="90" stroke-dasharray="4 4" stroke-width="1"></circle>
+<circle cx="100" cy="100" r="65" stroke-width="1.5"></circle>
+<polygon points="100,20 120,80 180,100 120,120 100,180 80,120 20,100 80,80" stroke-width="1"></polygon>
+<circle cx="100" cy="100" r="25" stroke-width="1"></circle>
+</svg>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+<!-- Identity block (5 cols) -->
+<div class="lg:col-span-5 flex items-start gap-5">
+<div class="relative shrink-0">
+<div class="w-20 h-20 rounded-full bg-surface-container flex items-center justify-center shadow-inner">
+<span class="font-headline-md text-headline-md tracking-wider text-secondary">AS</span>
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-xs">workspace_premium</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight truncate">Aarav Singhania</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed/70 text-on-secondary-fixed font-label-md text-label-md tracking-wider uppercase font-semibold">Verified Patron</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Patron of the Maison since November 2023</p>
+<div class="mt-3 flex flex-col sm:flex-row sm:items-center gap-y-1 sm:gap-x-4 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">phone_iphone</span>
+<span>+91 98765 43210</span>
+</span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-sm text-secondary">mail</span>
+<span class="truncate">aarav.singhania@okhdfcbank</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Tier Status & Points Progress (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-low rounded-xl p-5 shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold block">Current Tier Rank</span>
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight">Grand Cru Patron (Tier III)</h2>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-xl">military_tech</span>
+</div>
+</div>
+<div class="space-y-1.5 mt-3">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant font-medium">1,750 / 2,500 Rawdah Points</span>
+<span class="text-primary font-bold">70% to Imperial IV</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-secondary transition-all duration-700 ease-out" style="width: 70%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-right pt-0.5">
+              750 pts to elevate to Bespoke Private Reserve Access
+            </p>
+</div>
+</div>
+<!-- Quick Actions & Dossier Utility (3 cols) -->
+<div class="lg:col-span-3 flex flex-col justify-center gap-2.5">
+<button class="w-full h-11 px-4 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-surface-container-highest hover:text-primary transition-all flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-base">forum</span>
+<span>Concierge Chat</span>
+</button>
+<button class="w-full h-11 px-4 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">badge</span>
+<span>Edit Patron Profile</span>
+</button>
+</div>
+</div>
+<!-- Stat Badges Ribbon -->
+<div class="mt-8 pt-6 border-t-0 bg-surface-container-low/70 -mx-6 -mb-6 sm:-mx-8 sm:-mb-8 lg:-mx-10 lg:-mb-10 px-6 sm:px-8 lg:px-10 py-4 grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-lg">science</span>
+</div>
+<div>
+<span class="font-price-lg text-price-lg text-primary block leading-none">14</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mt-1">Acquired Flacons</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-lg">currency_rupee</span>
+</div>
+<div>
+<span class="font-price-lg text-price-lg text-primary block leading-none">₹48,250</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mt-1">Total Olfactory Value</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-lg">flight_takeoff</span>
+</div>
+<div>
+<span class="font-price-lg text-price-lg text-primary block leading-none">1 Active</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mt-1">In Aviation Transit</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-lg">savings</span>
+</div>
+<div>
+<span class="font-price-lg text-price-lg text-secondary block leading-none">700 Pts</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mt-1">Redeemable Reserve</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Two-Column Architectural Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- LEFT COLUMN: Operations, Profile & History (approx 65% / 8 cols) -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Active Consignment in Transit Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6 sm:p-8 relative overflow-hidden">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 gap-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Priority Air Consignment</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Consignment #RAW-84920</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Air Waybill: <span class="font-semibold text-primary">AWB-9482019481</span> • Dispatched via BlueDart Apex Express</p>
+</div>
+<div class="self-start sm:self-auto">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md uppercase tracking-wider font-bold shadow-sm">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>Out for Delivery Today (Mumbai)</span>
+</span>
+</div>
+</div>
+<!-- Product Vignette & Summary -->
+<div class="bg-surface-container-low rounded-xl p-4 sm:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-8">
+<div class="flex items-center gap-4">
+<div class="w-16 h-20 bg-surface rounded-lg overflow-hidden shrink-0 shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Two luxury artisanal perfume flacons in amber and clear crystal with heavy brass caps sitting on warm textured stone surface with warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATWd4njO7VdYnVGSEUpDrV-th5zPolPRZfuJfbzhS08e2XNeP1tUACh84421pCZo-V53nQNqkILP4Q1I_Gg_efboAj3l0E4qDJlL1ofmD0ZWW8QrGSCg7Ij5-mH8mQMZ1VrCnaGhaQkLNCeS6rLwt1AzXjMP_ytPA9YkZmEhZVrYf5kVY_ez6SyMFQJMc6TFmO94IoaYLH6ki47l0NNQ3o9SKk9hbqCKw9Tq5bFvbo"/>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary font-semibold">Santal Nocturne Extrait (50ml)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">+ Rose Damascena Attar (30ml) • Batch Reserve #24-B</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="px-2 py-0.5 rounded bg-surface font-label-md text-[10px] text-secondary uppercase font-semibold">Sealed Tester Vial Included</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Qty: 2</span>
+</div>
+</div>
+</div>
+<div class="text-left md:text-right w-full md:w-auto pt-2 md:pt-0 border-t md:border-t-0 border-surface-variant">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block">Settled Total (UPI Paid)</span>
+<span class="font-price-lg text-price-lg text-primary font-bold block mt-0.5">₹3,688</span>
+</div>
+</div>
+<!-- 4-Stage Physical Progress Bar -->
+<div class="py-2 mb-8">
+<div class="relative">
+<!-- Background Bar -->
+<div class="absolute top-1/2 left-0 w-full -translate-y-1/2 h-1 bg-surface-container-high rounded-full"></div>
+<!-- Active Progress Bar (approx 85%) -->
+<div class="absolute top-1/2 left-0 -translate-y-1/2 h-1 bg-secondary rounded-full" style="width: 82%;"></div>
+<!-- 4 Step Markers -->
+<div class="relative flex justify-between items-center text-center">
+<!-- Step 1 -->
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm text-xs font-bold ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-label-md text-label-md uppercase tracking-wider font-semibold text-primary mt-2">Botanical Harvest</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Jan 21 • 09:30</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm text-xs font-bold ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-label-md text-label-md uppercase tracking-wider font-semibold text-primary mt-2">Wax-Sealed Flacon</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Jan 22 • 14:10</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm text-xs font-bold ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-label-md text-label-md uppercase tracking-wider font-semibold text-primary mt-2">Aviation Transit</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Air Cargo BOM-04</span>
+</div>
+<!-- Step 4 (Current) -->
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md text-xs font-bold ring-4 ring-secondary/30 animate-pulse">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+</div>
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold text-secondary mt-2">Courier Delivery</span>
+<span class="font-body-sm text-[11px] text-primary font-semibold">Today by 18:00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t-0 bg-surface-container-low/40 -mx-6 -mb-6 sm:-mx-8 sm:-mb-8 p-4 sm:px-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">security</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Unopened seal eligible for 7-day complimentary return</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high font-label-md text-label-md uppercase tracking-wider text-primary transition-all">
+                View Invoice
+              </button>
+<button class="px-4 py-2 rounded-lg bg-primary hover:bg-surface-container-highest hover:text-primary text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-sm">radar</span>
+<span>Track Live Telemetry</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Olfactory Diagnostic & Harmonic Profile -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6 sm:p-8">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 gap-2">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold block mb-1">
+                Atelier Diagnostic Profile
+              </span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Olfactory Harmonic Resonance</h3>
+</div>
+<span class="self-start sm:self-auto px-3 py-1 rounded bg-surface-container font-label-md text-label-md text-primary font-semibold uppercase">
+              Updated Dec 2024
+            </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<!-- Left: Radar / Harmonic SVG Spectrum Chart (5 cols) -->
+<div class="md:col-span-5 flex flex-col items-center justify-center p-4 bg-surface-container-low rounded-xl">
+<div class="w-48 h-48 relative flex items-center justify-center">
+<!-- SVG Radar Polygon -->
+<svg class="w-full h-full overflow-visible" viewbox="0 0 160 160">
+<!-- Outer rings -->
+<circle class="text-surface-container-highest" cx="80" cy="80" fill="none" r="70" stroke="currentColor" stroke-width="1"></circle>
+<circle class="text-surface-container-highest" cx="80" cy="80" fill="none" r="48" stroke="currentColor" stroke-dasharray="2 2" stroke-width="1"></circle>
+<circle class="text-surface-container-highest" cx="80" cy="80" fill="none" r="24" stroke="currentColor" stroke-width="1"></circle>
+<!-- Axis Lines -->
+<line class="text-surface-container-highest" stroke="currentColor" stroke-width="1" x1="80" x2="80" y1="10" y2="150"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-width="1" x1="10" x2="150" y1="80" y2="80"></line>
+<!-- Harmonic Shape based on ratings (Resins: 94%, Woods: 88%, Florals: 72%, Ambergris: 60%) -->
+<!-- Top: Smoky Balsams (y: 80 - 70*0.94 = 14.2) -->
+<!-- Right: Woody Resins (x: 80 + 70*0.88 = 141.6) -->
+<!-- Bottom: Spiced Florals (y: 80 + 70*0.72 = 130.4) -->
+<!-- Left: Marine Ambergris (x: 80 - 70*0.60 = 38) -->
+<polygon class="text-secondary" fill="rgba(117, 90, 35, 0.18)" points="80,14.2 141.6,80 80,130.4 38,80" stroke="currentColor" stroke-width="2"></polygon>
+<!-- Radar points -->
+<circle class="fill-primary" cx="80" cy="14.2" r="3.5"></circle>
+<circle class="fill-primary" cx="141.6" cy="80" r="3.5"></circle>
+<circle class="fill-primary" cx="80" cy="130.4" r="3.5"></circle>
+<circle class="fill-primary" cx="38" cy="80" r="3.5"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="font-label-md text-[10px] uppercase font-bold text-secondary tracking-widest bg-surface/90 px-2 py-0.5 rounded shadow-xs">
+                    91% AF
+                  </span>
+</div>
+</div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant mt-2">
+                Spectral Balance Index
+              </span>
+</div>
+<!-- Right: Harmonic Percentage Bars & Formulator Synthesis (7 cols) -->
+<div class="md:col-span-7 space-y-4">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Identified Olfactory Archetype</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-0.5">Nocturnal Resinous &amp; Aged Woods Connoisseur</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+                  Your skin chemistry exhibits an exceptional affinity for dense heart notes and heavy molecular weights: Santalols, Frankincense tears, and slow-macerated aged attars.
+                </p>
+</div>
+<!-- Note Harmonics Breakdown -->
+<div class="space-y-3 pt-2">
+<!-- Bar 1 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-primary font-semibold">Smoky Balsams &amp; Omani Luban</span>
+<span class="text-secondary font-bold">94%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 94%;"></div>
+</div>
+</div>
+<!-- Bar 2 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-primary font-semibold">Woody Resins (Aged Mysore Sandalwood)</span>
+<span class="text-secondary font-bold">88%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 88%;"></div>
+</div>
+</div>
+<!-- Bar 3 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-primary font-semibold">Spiced Solar Florals (Taif Rose &amp; Saffron)</span>
+<span class="text-secondary font-bold">72%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 72%;"></div>
+</div>
+</div>
+<!-- Bar 4 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-primary font-semibold">Marine Ambergris &amp; Dry Earth</span>
+<span class="text-secondary font-bold">60%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-container-low rounded-lg mt-3 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-base shrink-0 mt-0.5">stylus_note</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+                  "Patron Aarav responds with highest resonance to extraits of 32%+ concentration, particularly our vintage 1984 Assam harvests."
+                </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="px-4 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high font-label-md text-label-md uppercase tracking-wider text-primary transition-all">
+                  Retake Diagnostic Quiz
+                </button>
+<button class="px-4 py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary/90 font-label-md text-label-md uppercase tracking-wider transition-all flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-sm">tune</span>
+<span>Harmonize Profile</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Atelier Commissions (History Table) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6 sm:p-8">
+<div class="flex items-center justify-between pb-6">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold block mb-1">Archive</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Recent Atelier Commissions</h3>
+</div>
+<a class="font-label-md text-label-md uppercase tracking-wider text-secondary hover:underline flex items-center gap-1" href="#">
+<span>View All 14 Commissions</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="space-y-4">
+<!-- Row 1 -->
+<div class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-16 rounded bg-surface overflow-hidden shrink-0 shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Dark heavy square glass flacon of Oud Al Maliki perfume with gold engraved label resting on raw aged sandalwood slab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqf3svnKOD5p3mOfOGAgi3hW-mLwIpGPG3tF23apMohhd_CYc-7bSFOoNnpPFbyr_radqCT0_AQw3C-STsb6NR41fRQNSNH9Vq4d0HYT94V08re_-PuQBnC3AfQRJHoKqE05xXGpyZdx93BtIEAwECxZDxPlJlKI2dM3gb0VcZTWt7dCuWfEfecYYyh68FGpL7MNk2v0iEZKBj41pw98V4pOoNy_z0A3IfOU1hx2Yn"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-primary font-semibold">Oud Al Maliki 1984 (50ml)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-md text-[10px] uppercase font-semibold">Extrait 36%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Order #RAW-78210 • Dispatched &amp; Delivered on Jan 14, 2025</p>
+<span class="font-body-sm text-[11px] text-secondary font-medium">Tamper-proof wax seal authenticated at Mumbai Haven</span>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+<span class="font-price-md text-price-md text-primary font-bold">₹11,950</span>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider text-primary transition-all">
+                    Reorder Batch
+                  </button>
+</div>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-16 rounded bg-surface overflow-hidden shrink-0 shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Six miniature perfume discovery vials neatly arranged in a velvet-lined luxury gift coffret box with gold foil logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxGWoZCbAYeOrD1ocNxn4z92RqZM5Yh_ZolRDRcVJP8eqI7M3QZaWk4yMOnUeKQ5KmYEecvmvuYuKzZtrCYSiI7Y1ZX5KhLvbDu9a4JiOJsoRpG5FrK_suOnntcv7U9jDKZiSBhi8v85gwRhxLfAUOk6uoHp5aCtpCYL-0psu9dd_6IxAnJivYKCGyVf-QAPlIFwXErKcd3YwDH3AQ4_Rw4tmgWIsc9KOfiCcTEdIh"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-primary font-semibold">The Royal Discovery Coffret (6 x 2.5ml)</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-[10px] uppercase font-semibold">Curated Set</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Order #RAW-69402 • Delivered Nov 28, 2024</p>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Includes Santal, Taif, Omani Ambergris, and Maliki sample</span>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+<span class="font-price-md text-price-md text-primary font-bold">₹1,850</span>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider text-primary transition-all">
+                    View Details
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Ledger, Addresses & Sommelier Concierge (approx 35% / 4 cols) -->
+<div class="lg:col-span-4 space-y-8">
+<!-- Patron Privilege & Vault Ledger -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Privilege Ledger</span>
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-5 mb-5 text-center">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">Available Royal Balance</span>
+<span class="font-display-lg text-headline-lg text-primary block leading-none font-headline-lg">700</span>
+<span class="font-label-md text-label-md text-secondary uppercase font-semibold tracking-wider block mt-1">Rawdah Points</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant block mt-2">Redeemable for ₹700 deduction at next checkout</span>
+</div>
+<div class="space-y-3 mb-6">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold block">Active Patron Entitlements:</span>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-base shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Try-Before-You-Open Discovery Flacon in all shipments</span>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-base shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Complimentary Air Dispatch with zero minimum floor</span>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-base shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Private Salon Sessions: Taj Lands End Mumbai (1 Reserved)</span>
+</div>
+</div>
+<button class="w-full py-3 px-4 rounded-lg bg-primary text-on-primary hover:bg-surface-container-highest hover:text-primary transition-all font-label-lg text-label-lg uppercase tracking-wider shadow-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm text-secondary">stars</span>
+<span>Redeem for Allocations</span>
+</button>
+</div>
+<!-- Primary Haven & Residence Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Primary Haven</span>
+<span class="material-symbols-outlined text-on-surface-variant text-base">pin_drop</span>
+</div>
+<div class="p-4 bg-surface-container-low rounded-xl mb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 rounded bg-surface font-label-md text-[10px] uppercase font-bold text-primary">Residence</span>
+<span class="font-label-md text-[10px] text-secondary font-semibold uppercase tracking-wider">Wax-Sealed Verified</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-semibold">Aarav Singhania</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+              Penthouse 42B, Sea Breeze Mansions<br/>
+              Marine Drive, Nariman Point Corridor<br/>
+              Mumbai, Maharashtra 400001
+            </p>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-2 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-xs text-secondary">phone</span>
+<span>+91 98765 43210</span>
+</p>
+</div>
+<div class="flex items-center justify-between">
+<button class="font-label-md text-label-md uppercase tracking-wider text-secondary hover:text-primary transition-colors flex items-center gap-1 font-semibold">
+<span>Manage All 3 Addresses</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="px-3 py-1 rounded bg-surface-container font-label-md text-label-md uppercase tracking-wider text-primary hover:bg-surface-container-high transition-colors">
+              Edit
+            </button>
+</div>
+</div>
+<!-- Designated Master Sommelier Contact -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-6 relative overflow-hidden">
+<div class="flex items-center gap-2 mb-3">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Designated Formateur</span>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<div class="w-14 h-14 rounded-full overflow-hidden shrink-0 shadow-sm ring-2 ring-secondary/30">
+<img class="w-full h-full object-cover" data-alt="Portrait of an elegant bespoke master perfumer wearing a tailored charcoal linen apron holding an olfactory scent strip in a Parisian laboratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXZXPSlvRhzPxoxFVni9B5CeVphmUwTYGZEsreHBmoAciwicS5P-8issPExAhLfykU70qwH0pmjXaCDs4ZKm3wBea2aGZmKY2ByUt_mDgXLSXHONT2GQydhLb46S6rxshdjcIoK8gzfD8wta90_ESxPMfQuhXKkLwBclCa-KsFJkjqmjbw9C9dX2xrF5jbMATLj73PwrOZTpGp2XNxrRiD3Zs1cWuRfjP0XxYtSGIV"/>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary font-bold">Maitre Tariq Al-Jamil</h4>
+<p class="font-body-sm text-body-sm text-secondary font-medium">Head of Bespoke Formulations</p>
+<span class="font-body-sm text-[11px] text-on-surface-variant block mt-0.5">Taj Lands End Salon, Mumbai</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5 leading-relaxed">
+            Available 09:00 to 21:00 IST for private maceration inquiries, custom accords, or seasonal harvest reservations.
+          </p>
+<a class="w-full py-3 px-4 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm" href="#">
+<span class="material-symbols-outlined text-base text-secondary">chat</span>
+<span>Initiate WhatsApp Concierge</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Quick Access Shortcuts Grid (4 Bespoke Cards) -->
+<div class="mt-12 pt-8">
+<div class="mb-6 flex items-center justify-between">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold block mb-1">Direct Vault Access</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Sanctuary Vault Services</h3>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tap to inspect private records</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+<!-- Shortcut 1: Wishlist -->
+<a class="p-6 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" href="#">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low group-hover:bg-secondary group-hover:text-on-secondary text-secondary flex items-center justify-center transition-colors mb-4">
+<span class="material-symbols-outlined text-xl">bookmark_heart</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-semibold group-hover:text-secondary transition-colors">Private Reserve Wishlist</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+              5 flacons earmarked including rare Bakhoor Al-Andalus and Vintage Taif.
+            </p>
+</div>
+<span class="mt-4 pt-4 border-t-0 font-label-md text-label-md uppercase tracking-wider text-secondary font-bold flex items-center gap-1">
+<span>Explore 5 Items</span>
+<span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</a>
+<!-- Shortcut 2: Addresses -->
+<a class="p-6 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" href="#">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low group-hover:bg-secondary group-hover:text-on-secondary text-secondary flex items-center justify-center transition-colors mb-4">
+<span class="material-symbols-outlined text-xl">apartment</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-semibold group-hover:text-secondary transition-colors">Registered Havens</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+              3 verified air-courier drop locations in Mumbai, New Delhi &amp; Bengaluru.
+            </p>
+</div>
+<span class="mt-4 pt-4 border-t-0 font-label-md text-label-md uppercase tracking-wider text-secondary font-bold flex items-center gap-1">
+<span>Manage Havens</span>
+<span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</a>
+<!-- Shortcut 3: Vault Security -->
+<a class="p-6 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" href="#">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low group-hover:bg-secondary group-hover:text-on-secondary text-secondary flex items-center justify-center transition-colors mb-4">
+<span class="material-symbols-outlined text-xl">lock_reset</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-semibold group-hover:text-secondary transition-colors">Vault Security &amp; Keys</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+              2FA enabled via Indian mobile OTP. Biometric authentication linked.
+            </p>
+</div>
+<span class="mt-4 pt-4 border-t-0 font-label-md text-label-md uppercase tracking-wider text-secondary font-bold flex items-center gap-1">
+<span>Security Settings</span>
+<span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</a>
+<!-- Shortcut 4: Olfactory Sessions -->
+<a class="p-6 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" href="#">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low group-hover:bg-secondary group-hover:text-on-secondary text-secondary flex items-center justify-center transition-colors mb-4">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-semibold group-hover:text-secondary transition-colors">Sensory Consultation</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-relaxed">
+              Schedule your next in-person private decanting session at Taj Lands End.
+            </p>
+</div>
+<span class="mt-4 pt-4 border-t-0 font-label-md text-label-md uppercase tracking-wider text-secondary font-bold flex items-center gap-1">
+<span>Book Appointment</span>
+<span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</a>
+</div>
+</div>
+<!-- Maison Trust & Authentic Harvest Statement Ribbon -->
+<div class="mt-14 p-6 bg-surface-container-low rounded-xl flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface flex items-center justify-center text-secondary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-2xl">verified_user</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-semibold block">IFRA Certified Slow Distillation Protocol</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Every commissioned flacon is bottled at full maceration strength without synthetic phthalates or bulk carriers.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-4 shrink-0 font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">flight</span> Express Air Mumbai
+        </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">verified</span> Pure Assam &amp; Taif
+        </span>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface pt-20 pb-12 mt-24 shadow-[0_-1px_12px_rgba(0,0,0,0.03)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-16 border-b border-surface-container-highest"><div class="lg:col-span-2 pr-0 lg:pr-10"><span class="font-headline-md text-headline-md tracking-tight uppercase text-primary block mb-2">BAYT AL RAWDAH</span><span class="font-label-md text-label-md tracking-[0.2em] text-secondary uppercase block mb-4">Artisanal Haute Parfumerie</span><p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">Distilling sacred harvests, rare wild ouds, and precious ambergris into timeless olfactory compositions. Handcrafted in micro-batches conforming to strict IFRA botanical standards and traditional slow-aging rituals.</p><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-surface flex items-center justify-center text-secondary shadow-sm"><span class="material-symbols-outlined text-lg">verified_user</span></div><div><span class="font-label-lg text-label-lg uppercase tracking-wider block text-primary">IFRA Certified &amp; Cruelty-Free</span><span class="font-body-sm text-body-sm text-on-surface-variant block">100% Verified Authentic Harvest Extracts</span></div></div></div><div><h4 class="font-title-md text-title-md uppercase tracking-wider text-primary mb-5">Client Care &amp; Concierge</h4><ul class="space-y-3 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Private Olfactory Consultation</a></li><li><a class="hover:text-primary transition-colors" href="#">Track Bespoke Dispatch</a></li><li><a class="hover:text-primary transition-colors" href="#">Sealed Vial Exchange Policy</a></li><li><a class="hover:text-primary transition-colors" href="#">Patron Privilege Membership</a></li><li><a class="hover:text-primary transition-colors" href="#">Care for Extrait Flacons</a></li></ul></div><div><h4 class="font-title-md text-title-md uppercase tracking-wider text-primary mb-5">Maison Boutiques</h4><div class="space-y-4 font-body-sm text-body-sm text-on-surface-variant"><div><strong class="block font-title-md text-primary">Mumbai Sanctuary</strong><span>Taj Lands End, Bandra West</span><span class="block text-secondary font-label-md text-label-md mt-0.5">Private Salons by Appointment</span></div><div><strong class="block font-title-md text-primary">Parisian Atelier</strong><span>18 Rue de la Paix, 75002 Paris</span></div><div><strong class="block font-title-md text-primary">Dubai Flagship</strong><span>Fashion Avenue, The Dubai Mall</span></div></div></div><div><h4 class="font-title-md text-title-md uppercase tracking-wider text-primary mb-5">The Gazette Dispatch</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Receive private invitations to confidential harvest reserves and limited-edition extraits.</p><form class="space-y-3"><div class="relative"><input class="w-full h-11 px-3.5 bg-surface text-on-surface font-body-sm text-body-sm border border-outline-variant focus:outline-none focus:border-secondary transition-colors placeholder:text-on-surface-variant/60 rounded" placeholder="Your email address" type="email"/><button class="absolute right-1.5 top-1.5 h-8 px-3 bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-surface-variant hover:text-on-surface transition-colors rounded" type="button">Join</button></div><span class="font-label-md text-label-md text-on-surface-variant block">Strictly confidential. No unwarranted dispatches.</span></form></div></div><div class="pt-10 flex flex-col md:flex-row items-center justify-between gap-6 font-body-sm text-body-sm text-on-surface-variant"><div class="flex flex-wrap items-center gap-6 font-label-md text-label-md uppercase tracking-widest"><span>© 2025 BAYT AL RAWDAH HAUTE PARFUMERIE</span><span>•</span><a class="hover:text-primary transition-colors" href="#">Confidentiality &amp; Privacy</a><span>•</span><a class="hover:text-primary transition-colors" href="#">Terms of Heritage</a><span>•</span><a class="hover:text-primary transition-colors" href="#">Authenticity Guarantee</a></div><div class="flex items-center gap-4 text-xs font-label-md tracking-wider uppercase text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-secondary">lock</span>UPI &amp; NetBanking</span><span>•</span><span>Express Air Cargo</span><span>•</span><span>Tamper-Proof Wax Sealed</span></div></div></div></footer></body></html>

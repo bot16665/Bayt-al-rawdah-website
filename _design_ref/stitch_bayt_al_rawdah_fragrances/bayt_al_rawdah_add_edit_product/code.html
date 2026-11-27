@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-container":"#89847a","on-primary-container":"#858484","surface-container-lowest":"#ffffff","on-background":"#1c1c19","on-tertiary-fixed-variant":"#4a463e","error":"#ba1a1a","tertiary-fixed":"#e9e2d6","on-primary":"#ffffff","on-tertiary-fixed":"#1e1b14","primary-container":"#1c1c1c","tertiary-container":"#1e1c15","on-primary-fixed-variant":"#474746","tertiary":"#010100","on-secondary":"#ffffff","primary-fixed-dim":"#c8c6c5","surface-container-low":"#f6f3ee","on-tertiary":"#ffffff","secondary-fixed":"#ffdea6","on-surface-variant":"#444748","inverse-on-surface":"#f3f0eb","inverse-surface":"#31302d","secondary-container":"#fed894","surface-dim":"#dcdad5","on-surface":"#1c1c19","error-container":"#ffdad6","background":"#fcf9f4","surface-container-high":"#ebe8e3","on-primary-fixed":"#1b1b1b","primary-fixed":"#e5e2e1","surface-container-highest":"#e5e2dd","surface-variant":"#e5e2dd","tertiary-fixed-dim":"#ccc6ba","secondary-fixed-dim":"#e6c180","on-secondary-container":"#785c26","on-secondary-fixed":"#271900","outline-variant":"#c4c7c7","inverse-primary":"#c8c6c5","on-error":"#ffffff","on-secondary-fixed-variant":"#5b430d","surface-container":"#f0ede9","outline":"#747878","surface-bright":"#fcf9f4","on-error-container":"#93000a","secondary":"#755a23","surface-tint":"#5f5e5e","primary":"#010101","surface":"#fcf9f4"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-desktop":"3.5rem","gutter-desktop":"2rem","space-lg":"1.5rem","margin-tablet":"2rem","margin":"1rem","gutter-tablet":"1.5rem","space-xl":"2.5rem","space-md":"1rem","gutter":"1rem","space-sm":"0.5rem","space-xs":"0.25rem"},fontFamily:{"headline-sm":["Playfair Display"],"headline-lg-mobile":["Playfair Display"],"display-lg-mobile":["Playfair Display"],"label-md":["Plus Jakarta Sans"],"display-lg":["Playfair Display"],"body-sm":["Plus Jakarta Sans"],"price-lg":["Plus Jakarta Sans"],"headline-md":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"price-md":["Plus Jakarta Sans"],"headline-lg":["Playfair Display"]},fontSize:{"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"0em","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-md":["11px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"500"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"price-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"600"}],"label-lg":["13px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"price-md":["15px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-low z-50 flex flex-col justify-between py-6 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="px-6 pb-6"><h1 class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary">Bayt Al Rawdah</h1><p class="font-label-md text-label-md uppercase tracking-widest text-secondary mt-1">Atelier Management Suite</p></div><nav class="flex flex-col gap-1 px-4 mt-2" data-active-classes="bg-primary text-on-primary font-title-md"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-body-md text-body-md">Dashboard</span></a><a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg transition-all bg-primary text-on-primary font-title-md" data-path="products" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-body-md text-body-md">Products</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="orders" href="#"><span class="material-symbols-outlined text-[20px]">local_shipping</span><span class="font-body-md text-body-md">Orders</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="coupons" href="#"><span class="material-symbols-outlined text-[20px]">loyalty</span><span class="font-body-md text-body-md">Coupons</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="customers" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span class="font-body-md text-body-md">Customers</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">insert_chart</span><span class="font-body-md text-body-md">Analytics</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span class="font-body-md text-body-md">Settings</span></a></nav></div><div class="px-6"><div class="bg-surface-container p-4 rounded-xl flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-[24px]">verified</span><div><p class="font-label-lg text-label-lg text-on-surface">Batch Certified</p><p class="font-body-sm text-body-sm text-on-surface-variant">IFRA Formulation v4.2</p></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-8 flex items-center justify-between"><div class="relative flex items-center w-96"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest text-on-surface placeholder:text-outline rounded-lg font-body-sm text-body-sm focus:outline-none" placeholder="Search catalog, batches, patrons..." type="text"/></div><div class="flex items-center gap-6"><a class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-secondary text-[18px]">storefront</span><span class="font-label-lg text-label-lg">View Live Boutique</span></a><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-3 pl-2"><div class="text-right"><p class="font-label-lg text-label-lg text-on-surface leading-tight">Tariq Al-Rawdah</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Master Formulator</p></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 px-8 bg-background min-h-screen"><div class="flex flex-col w-full pb-16">
+<!-- Top Breadcrumb & Action Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8">
+<div class="flex flex-col gap-2">
+<a class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-[18px] group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
+<span class="font-label-lg text-label-lg">Back to Products</span>
+</a>
+<div class="flex items-center gap-3.5 flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Edit Product: Santal Nocturne (Extrait de Parfum)</h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase tracking-wider shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          Active in Boutique
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Master Formula ID: <span class="font-label-md uppercase text-on-surface tracking-widest">BTR-EXT-1998-SN</span> • Formulation revision: Nov 2024</p>
+</div>
+<div class="flex items-center gap-3 self-start md:self-auto">
+<button class="px-5 py-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-title-md text-title-md transition-all" type="button">
+        Discard Changes
+      </button>
+<button class="flex items-center gap-2 px-6 py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-title-md text-title-md shadow-md hover:shadow-lg transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">verified</span>
+<span>Save &amp; Publish Product</span>
+</button>
+</div>
+</div>
+<!-- Main Grid: 2/3 and 1/3 -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT 8 COLS: Deep Craft Details -->
+<div class="lg:col-span-8 flex flex-col gap-8">
+<!-- 1. General Information Card -->
+<section class="bg-surface-container-lowest p-7 rounded-xl shadow-[0_8px_24px_-4px_rgba(28,28,28,0.06)] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">auto_stories</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">General Information</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Atelier Core Specs</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface">Product Title / Designation</label>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Santal Nocturne"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface">Maison / Provenance Brand</label>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Bayt Al Rawdah - Private Reserve"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface">Editorial Tagline</label>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Handcrafted Artisanal Extrait with Pure Vintage Mysore Sandalwood"/>
+</div>
+<!-- Rich Text Olfactory Prose Editor -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface">Fragrance Biography &amp; Composition Narrative</label>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Rich Text Narrative</span>
+</div>
+<!-- Editor Toolbar -->
+<div class="flex flex-wrap items-center gap-1.5 p-2 rounded-t-lg bg-surface-container text-on-surface-variant">
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Bold" type="button">
+<span class="material-symbols-outlined text-[18px]">format_bold</span>
+</button>
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Italic" type="button">
+<span class="material-symbols-outlined text-[18px]">format_italic</span>
+</button>
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Underline" type="button">
+<span class="material-symbols-outlined text-[18px]">format_underlined</span>
+</button>
+<span class="h-4 w-px bg-surface-variant mx-1"></span>
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Bullet List" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span>
+</button>
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Quote" type="button">
+<span class="material-symbols-outlined text-[18px]">format_quote</span>
+</button>
+<button class="p-1.5 rounded hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Insert Link" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<span class="h-4 w-px bg-surface-variant mx-1"></span>
+<span class="font-label-md text-label-md text-secondary ml-auto pr-2 uppercase">180-Day Carboy Aging Active</span>
+</div>
+<!-- Editor Body -->
+<div class="p-4 rounded-b-lg bg-surface-container-low min-h-[170px] text-on-surface font-body-md text-body-md flex flex-col gap-3.5 focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#755a23] transition-all">
+<p>
+              Born from a twilight journey through the fragrant sanctums of old Mysore, <strong class="font-semibold text-primary">Santal Nocturne</strong> is an unhurried meditation on raw arboreal nobility. Distilled in micro-batches and gently aged for 180 uninterrupted days in tinted Italian glass demijohns, the scent yields a velvety, tactile radiance unknown to industrial compositions.
+            </p>
+<p>
+              At the core lies authentic 1998 heartwood oil, enriched with natural gray ambergris infusions and cold-pressed Florentine iris butter. Every batch conforms rigorously to IFRA 50th Amendment standard certifications while honoring historical Arabian attar maceration techniques.
+            </p>
+</div>
+</div>
+</section>
+<!-- 2. Olfactory Architecture & Classification Card -->
+<section class="bg-surface-container-lowest p-7 rounded-xl shadow-[0_8px_24px_-4px_rgba(28,28,28,0.06)] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">science</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Olfactory Architecture &amp; Pyramid</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Formula Formulation</span>
+</div>
+<!-- Gender & Concentration row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Gender selection pills -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface">Olfactory Persona / Gender</label>
+<div class="flex items-center gap-2 p-1.5 bg-surface-container-low rounded-lg">
+<label class="flex-1 text-center py-2 rounded-md font-label-lg text-label-lg bg-primary text-on-primary cursor-pointer transition-all shadow-sm">
+<input checked="" class="hidden" name="persona" type="radio"/>
+                Unisex
+              </label>
+<label class="flex-1 text-center py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface cursor-pointer transition-all">
+<input class="hidden" name="persona" type="radio"/>
+                For Him
+              </label>
+<label class="flex-1 text-center py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface cursor-pointer transition-all">
+<input class="hidden" name="persona" type="radio"/>
+                For Her
+              </label>
+</div>
+</div>
+<!-- Fragrance Concentration -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface">Fragrance Concentration</label>
+<div class="h-12 px-4 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface font-medium">Extrait de Parfum (32% oil concentration)</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">workspace_premium</span>
+</div>
+</div>
+</div>
+<!-- Scent Family Multi-select -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface">Scent Family Accord</label>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary text-on-primary font-body-sm text-body-sm shadow-sm">
+<span>Woody &amp; Sandalwood</span>
+<button class="hover:text-secondary-fixed transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary text-on-primary font-body-sm text-body-sm shadow-sm">
+<span>Smoky Amber</span>
+<button class="hover:text-secondary-fixed transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Add Accord</span>
+</button>
+</div>
+</div>
+<!-- Notes Breakdown Pyramid -->
+<div class="flex flex-col gap-4 pt-2">
+<!-- Top Notes -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>
+                Top / Head Notes (Initial Flash)
+              </label>
+<span class="font-label-md text-label-md text-on-surface-variant">0 - 20 Minutes</span>
+</div>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Guatemalan Cardamom, Italian Bergamot, Golden Saffron Thread"/>
+</div>
+<!-- Middle Notes -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                Heart / Middle Notes (Soul of Blend)
+              </label>
+<span class="font-label-md text-label-md text-on-surface-variant">20 Mins - 4 Hours</span>
+</div>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Florentine Iris Butter, Ceylon Cinnamon, Smoked Papyrus"/>
+</div>
+<!-- Base Notes -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                Base / Drydown Notes (The Resonance)
+              </label>
+<span class="font-label-md text-label-md text-on-surface-variant">4 - 24+ Hours</span>
+</div>
+<input class="h-12 px-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#755a23] transition-all" type="text" value="Vintage Mysore Sandalwood (1998), Pure Ambergris, Wild Vetiver"/>
+</div>
+</div>
+</section>
+<!-- 3. Size Variants & Inventory Matrix Table Card -->
+<section class="bg-surface-container-lowest p-7 rounded-xl shadow-[0_8px_24px_-4px_rgba(28,28,28,0.06)] flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-2">
+<div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">inventory</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Flacon Sizes &amp; Inventory Matrix</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Real-time batch allocations, SKUs, and retail pricing tiers</p>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors self-start sm:self-auto" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add Size Variant</span>
+</button>
+</div>
+<!-- Table Container -->
+<div class="overflow-x-auto -mx-2">
+<table class="w-full text-left min-w-[760px] border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface font-label-md text-label-md uppercase tracking-wider">
+<th class="py-3 px-3 rounded-l-lg text-center w-12">Def.</th>
+<th class="py-3 px-3">Variant Flacon</th>
+<th class="py-3 px-3">Selling Price</th>
+<th class="py-3 px-3">MRP (Strike)</th>
+<th class="py-3 px-3">Stock Units</th>
+<th class="py-3 px-3">SKU Identifier</th>
+<th class="py-3 px-3">Threshold</th>
+<th class="py-3 px-3 rounded-r-lg text-center">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-transparent font-body-sm text-body-sm">
+<!-- Row 1: 30ml -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-3.5 px-3 text-center">
+<input class="w-4 h-4 accent-primary cursor-pointer" name="default_flacon" type="radio"/>
+</td>
+<td class="py-3.5 px-3 font-title-md text-title-md text-on-surface">
+                  30ml Travel
+                </td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low font-price-md text-price-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_1px_#755a23]" type="text" value="1,799"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low text-on-surface-variant line-through focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_1px_#755a23]" type="text" value="2,199"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<input class="w-16 h-8 px-2 rounded bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_1px_#755a23]" type="number" value="18"/>
+</td>
+<td class="py-3.5 px-3 font-mono text-xs text-on-surface">RAW-SNT-30</td>
+<td class="py-3.5 px-3 text-on-surface-variant">10</td>
+<td class="py-3.5 px-3 text-center">
+<span class="inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold bg-surface-container text-on-surface">Adequate</span>
+</td>
+</tr>
+<!-- Row 2: 50ml (DEFAULT) -->
+<tr class="bg-surface-container/30 hover:bg-surface-container-low/80 transition-colors group">
+<td class="py-3.5 px-3 text-center">
+<input checked="" class="w-4 h-4 accent-primary cursor-pointer" name="default_flacon" type="radio"/>
+</td>
+<td class="py-3.5 px-3 font-title-md text-title-md text-primary flex items-center gap-2">
+<span>50ml Signature</span>
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-label-md">PRIMARY</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-lowest font-price-md text-price-md text-on-surface shadow-sm focus:outline-none focus:shadow-[0_0_0_1px_#755a23]" type="text" value="2,499"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low text-on-surface-variant line-through focus:outline-none focus:bg-surface-container-lowest" type="text" value="3,499"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<input class="w-16 h-8 px-2 rounded bg-error-container text-on-error-container font-semibold focus:outline-none" type="number" value="7"/>
+</td>
+<td class="py-3.5 px-3 font-mono text-xs text-on-surface">RAW-SNT-50</td>
+<td class="py-3.5 px-3 text-on-surface-variant">10</td>
+<td class="py-3.5 px-3 text-center">
+<span class="inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold bg-error-container text-on-error-container">Low Stock</span>
+</td>
+</tr>
+<!-- Row 3: 100ml -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-3.5 px-3 text-center">
+<input class="w-4 h-4 accent-primary cursor-pointer" name="default_flacon" type="radio"/>
+</td>
+<td class="py-3.5 px-3 font-title-md text-title-md text-on-surface">
+                  100ml Grand Flacon
+                </td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low font-price-md text-price-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_1px_#755a23]" type="text" value="4,299"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low text-on-surface-variant line-through focus:outline-none focus:bg-surface-container-lowest" type="text" value="5,499"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<input class="w-16 h-8 px-2 rounded bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest" type="number" value="14"/>
+</td>
+<td class="py-3.5 px-3 font-mono text-xs text-on-surface">RAW-SNT-100</td>
+<td class="py-3.5 px-3 text-on-surface-variant">10</td>
+<td class="py-3.5 px-3 text-center">
+<span class="inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold bg-surface-container text-on-surface">Adequate</span>
+</td>
+</tr>
+<!-- Row 4: 2ml Vial -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-3.5 px-3 text-center">
+<input class="w-4 h-4 accent-primary cursor-pointer" name="default_flacon" type="radio"/>
+</td>
+<td class="py-3.5 px-3 font-title-md text-title-md text-on-surface">
+                  2ml Sample Vial
+                </td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low font-price-md text-price-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_1px_#755a23]" type="text" value="199"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="relative w-24">
+<span class="absolute left-2.5 top-2 text-on-surface-variant text-xs">₹</span>
+<input class="w-full h-8 pl-6 pr-2 rounded bg-surface-container-low text-on-surface-variant line-through focus:outline-none focus:bg-surface-container-lowest" type="text" value="250"/>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<input class="w-16 h-8 px-2 rounded bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest" type="number" value="150"/>
+</td>
+<td class="py-3.5 px-3 font-mono text-xs text-on-surface">RAW-SNT-02</td>
+<td class="py-3.5 px-3 text-on-surface-variant">25</td>
+<td class="py-3.5 px-3 text-center">
+<span class="inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold bg-surface-container text-on-surface">In Stock</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Inventory Sparkline Summary -->
+<div class="flex flex-col sm:flex-row items-center justify-between p-4 bg-surface-container-low rounded-xl gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[24px]">warehouse</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">189 Total Available Flacons Across All Sizes</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Next maturation harvest release planned in 24 calendar days</p>
+</div>
+</div>
+<!-- Sparkline representation -->
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Velocity:</span>
+<svg class="w-24 h-6 text-secondary" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 24">
+<path d="M0 18 Q 20 6, 40 14 T 80 4 T 100 12" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="font-label-md text-label-md text-on-surface font-semibold">+18.4%</span>
+</div>
+</div>
+</section>
+</div>
+<!-- RIGHT 4 COLS: Visual Gallery, Marketing Badges, Channel Control -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<!-- 4. Product Imagery Upload Card -->
+<section class="bg-surface-container-lowest p-7 rounded-xl shadow-[0_8px_24px_-4px_rgba(28,28,28,0.06)] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">photo_camera</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Product Imagery</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">5 / 8 Assets</span>
+</div>
+<!-- Main Hero Image Box -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden shadow-sm group">
+<img alt="Santal Nocturne Extrait flacon on travertine" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ALJJyrC1Ti56PZTZQr2liAxA3gwC6crLNSTAXPi8XfpHJfl1oTKP1l67c_sfeu565aBPxbTcOncfNrhulepgIZVLAVZCyQU-VmRtRpFbeI0fBaaCsFc59_RO7yj46LU5gBBB4Ioa7a8HjHoSp4TUuWDosicjD3QHrZpLOtb1IplQFpVUflz6MJZHXxDzwC1ofKpubGAYYQUvNhjEaGMmEIQy1ASikKqbER4hs7Lvu-Og9RMA8g"/>
+<!-- Badge -->
+<div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-on-primary font-label-md text-label-md uppercase tracking-wider flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-fixed">star</span>
+              Main Cover
+            </div>
+<!-- Quick Actions Overlay -->
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-primary/80 via-primary/40 to-transparent flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-primary font-label-md text-label-md flex items-center gap-1 hover:underline" type="button">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+                Replace Asset
+              </button>
+<button class="text-error-container hover:text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">Hero Shot: 3000x4000px, 32-bit Warm Alabaster Grade</p>
+</div>
+<!-- Gallery Slots Drag Grid -->
+<div class="flex flex-col gap-3">
+<label class="font-label-lg text-label-lg text-on-surface">Gallery Slots (Drag to re-order)</label>
+<div class="grid grid-cols-2 gap-3">
+<!-- Slot 1: Lifestyle Flatlay -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container aspect-square group flex flex-col justify-end p-2">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Overhead luxury editorial flatlay of amber perfume flacon with raw cardamom pods, sliced dried bergamot, and raw sandalwood wood shavings on textured beige unglazed stoneware." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoxP5Y-opK160WsQuBX1E5qs9tcPqvKxGg9Eu2mcRMocbOmR2lSqWvU59u5VLkk8aRWHP6CKPoDHooMGsqHFECidbu9Dl1PgG_cjyWpJF1LaSR6R3rOhEaqtnyUrGtKxz9VvsAqKWCsMghaeQhFEReBWLZis9DLUjBoLew59aQXtqJ4wo8z1wOstVldAsVVJvXotFnJpjuR7BlKz5pXNyI1-l7P9JWTeaLzGoQ06xq"/>
+<div class="absolute top-1.5 left-1.5 cursor-grab p-1 bg-surface/75 backdrop-blur rounded text-on-surface">
+<span class="material-symbols-outlined text-[14px]">drag_indicator</span>
+</div>
+<div class="relative z-10 bg-surface/90 backdrop-blur-sm px-2 py-1 rounded text-[11px] font-label-md text-on-surface truncate">
+                Lifestyle Flatlay
+              </div>
+</div>
+<!-- Slot 2: Spray Mist / Texture -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container aspect-square group flex flex-col justify-end p-2">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Ultra fine microscopic golden fragrance mist caught against deep warm charcoal shadows with golden rays of sunlight illuminating suspended aromatic droplets." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxLvtM7YG7YZLOpOiIdZ1rfQuHgsglHZ6jjBKkZss5knHe5Vd__j49HZmzDHdxuoXFtEzz1JOJm-fYB_QWqF1xU7a8wa3VCbCM21ZwlYXNXT-ncg433U4pGYmblwKXaojFNAi7RFXosu5zooRhXud_si0021cXtC4DQl9rKKUG2ll9XzyPfdGduzGH8T3_AZiElMC5O-D5NnkMxZ5tKvIrwU_4QbsLG2dDmq4iLREn"/>
+<div class="absolute top-1.5 left-1.5 cursor-grab p-1 bg-surface/75 backdrop-blur rounded text-on-surface">
+<span class="material-symbols-outlined text-[14px]">drag_indicator</span>
+</div>
+<div class="relative z-10 bg-surface/90 backdrop-blur-sm px-2 py-1 rounded text-[11px] font-label-md text-on-surface truncate">
+                Atomizer Mist
+              </div>
+</div>
+<!-- Slot 3: Presentation Box -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container aspect-square group flex flex-col justify-end p-2">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Heavyweight rigid paper unboxing presentation case in textured warm ecru linen with gold hot-stamped Arabic calligraphy and black velvet insert." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAugCKg7pZZz5qTxXRVRYBHwWX5J6BAbO0CNwSSnyP7pm1bVuMmGr95D6MHn4dLkrX7U-ujjBzDS58Zndp8YlalFq99LHFrgXePYa1NMFa9TaauU2CgzBV2pLFRaO8rnyeodeAlAtTWKKOeq5zhlBIAToLW3Qi1_kJJ-G0-ombLDocWmhcBHUBlPzVyO0SE1PexE-JtQO-1L5KtVZSFjimIJ0vLLs3Wv76PUeqZik6"/>
+<div class="absolute top-1.5 left-1.5 cursor-grab p-1 bg-surface/75 backdrop-blur rounded text-on-surface">
+<span class="material-symbols-outlined text-[14px]">drag_indicator</span>
+</div>
+<div class="relative z-10 bg-surface/90 backdrop-blur-sm px-2 py-1 rounded text-[11px] font-label-md text-on-surface truncate">
+                Presentation Coffret
+              </div>
+</div>
+<!-- Slot 4: Discovery Box -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container aspect-square group flex flex-col justify-end p-2">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Artisanal perfume discovery presentation box with glass vials nestled in off-white textured cotton pulp paper packaging in warm natural sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnnQcaahuuooG4raI9UJ_ZuIaVrTkGLmju6aZGcJv2AdBhTddwhBv3gStirpWZ3_qSJJOkSg3fPULobHmqYXf_IQouZlXhxDt1eTmSxRJbnRIlAVBEMtMkQO69FPqGplXN8fvZeQVHmkXkk3KT8O_z085ctvyBZ8BLT-x5ZDn272HBOlFihd3JngOyboAw4XzyJTlW-q_t4E8-GkI2vYHQVxmHhzMfm6jYoeZ7w1wS"/>
+<div class="absolute top-1.5 left-1.5 cursor-grab p-1 bg-surface/75 backdrop-blur rounded text-on-surface">
+<span class="material-symbols-outlined text-[14px]">drag_indicator</span>
+</div>
+<div class="relative z-10 bg-surface/90 backdrop-blur-sm px-2 py-1 rounded text-[11px] font-label-md text-on-surface truncate">
+                Discovery Set Co-pack
+              </div>
+</div>
+</div>
+</div>
+<!-- Upload Dropzone -->
+<div class="flex flex-col items-center justify-center p-6 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer text-center group">
+<div class="w-10 h-10 rounded-full bg-surface-container-high group-hover:bg-surface-container-lowest flex items-center justify-center text-primary mb-2 transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">+ Upload Flacon Photo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[220px] mt-1">High resolution PNG/JPG, min 1200x1200px, warm neutral background preferred</p>
+</div>
+</section>
+<!-- 5. Sales Channels & Badges Card -->
+<section class="bg-surface-container-lowest p-7 rounded-xl shadow-[0_8px_24px_-4px_rgba(28,28,28,0.06)] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified_user</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Badges &amp; Visibility</h2>
+</div>
+<span class="font-label-md text-label-md text-secondary uppercase">Boutique Display</span>
+</div>
+<!-- Badges to display -->
+<div class="flex flex-col gap-3">
+<label class="font-label-lg text-label-lg text-on-surface">Editorial Badges</label>
+<div class="grid grid-cols-2 gap-2.5">
+<label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-primary rounded cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Bestseller</span>
+</label>
+<label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="w-4 h-4 accent-primary rounded cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">New Harvest</span>
+</label>
+<label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-primary rounded cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Rare Batch</span>
+</label>
+<label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-primary rounded cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Private Reserve</span>
+</label>
+</div>
+</div>
+<!-- Tax & Shipping Attributes -->
+<div class="flex flex-col gap-3 pt-2">
+<label class="font-label-lg text-label-lg text-on-surface">Compliance &amp; Logistics</label>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">receipt_long</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium">GST 18% inclusive</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tax calculated into all flacon variant tiers</p>
+</div>
+</div>
+<!-- Interactive Switch Toggle -->
+<button class="w-11 h-6 rounded-full bg-primary p-0.5 flex items-center transition-colors" type="button">
+<div class="w-5 h-5 rounded-full bg-on-primary translate-x-5 transition-transform"></div>
+</button>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">flight_takeoff</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Fragrance Express Air Transit</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Flammable liquids compliant dangerous goods air packing</p>
+</div>
+</div>
+<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer" type="checkbox"/>
+</div>
+</div>
+<!-- SEO Preview & Slug -->
+<div class="flex flex-col gap-2 pt-2">
+<label class="font-label-lg text-label-lg text-on-surface">Canonical Search Engine Preview</label>
+<div class="p-3.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary truncate">baytalrawdah.com/fragrances/santal-nocturne</span>
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Santal Nocturne | Extrait de Parfum Private Reserve</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">
+              An unhurried sandalwood extrait distilled with 1998 vintage Mysore heartwood, Guatemalan cardamom, and ambergris infusions.
+            </p>
+</div>
+</div>
+</section>
+<!-- Quick Trust Summary Ribbon in Atelier Style -->
+<div class="p-4 rounded-xl bg-surface-container flex items-center gap-3.5">
+<span class="material-symbols-outlined text-secondary text-[26px]">gavel</span>
+<div class="flex flex-col">
+<p class="font-label-lg text-label-lg text-on-surface">Atelier Guarantee</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Changes saved here deploy directly to the live POS and flagship e-commerce storefront immediately.</p>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

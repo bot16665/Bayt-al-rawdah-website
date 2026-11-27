@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed": "#1b1b1b", "primary": "#010101", "inverse-on-surface": "#f3f0eb", "background": "#fcf9f4", "on-primary-fixed-variant": "#474746", "surface-variant": "#e5e2dd", "error-container": "#ffdad6", "inverse-primary": "#c8c6c5", "surface-container-low": "#f6f3ee", "surface-bright": "#fcf9f4", "surface-container-high": "#ebe8e3", "surface-container": "#f0ede9", "surface-container-highest": "#e5e2dd", "on-primary": "#ffffff", "on-tertiary-fixed": "#1e1b14", "on-tertiary-fixed-variant": "#4a463e", "on-error": "#ffffff", "tertiary-container": "#1e1c15", "on-secondary": "#ffffff", "outline-variant": "#c4c7c7", "on-surface": "#1c1c19", "secondary-fixed": "#ffdea6", "on-secondary-fixed-variant": "#5b430d", "secondary-container": "#fed894", "on-primary-container": "#858484", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "tertiary-fixed-dim": "#ccc6ba", "surface": "#fcf9f4", "inverse-surface": "#31302d", "on-tertiary-container": "#89847a", "on-surface-variant": "#444748", "secondary": "#755a23", "tertiary-fixed": "#e9e2d6", "tertiary": "#010100", "on-background": "#1c1c19", "on-tertiary": "#ffffff", "surface-dim": "#dcdad5", "primary-container": "#1c1c1c", "on-secondary-fixed": "#271900", "secondary-fixed-dim": "#e6c180", "on-secondary-container": "#785c26", "primary-fixed": "#e5e2e1", "outline": "#747878", "primary-fixed-dim": "#c8c6c5", "surface-tint": "#5f5e5e", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-tablet": "2rem", "margin": "1rem", "gutter": "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "margin-desktop": "3.5rem", "gutter-desktop": "2rem", "gutter-tablet": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem" }, "fontFamily": { "label-md": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "price-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "price-lg": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "title-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"] }, "fontSize": { "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "price-md": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }], "price-lg": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }], "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-primary text-secondary-fixed-dim px-margin py-1.5 flex items-center justify-center gap-space-xs text-center"><span class="material-symbols-outlined text-[14px] text-secondary-fixed">local_shipping</span><span class="font-label-md text-label-md tracking-wider uppercase font-medium">Free shipping above Rs. 999 | COD available</span><span class="material-symbols-outlined text-[13px] text-secondary-fixed">auto_awesome</span></div><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Open Menu" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors"><span class="material-symbols-outlined text-[24px]">menu</span></button><button aria-label="Search Fragrances" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button></div><div class="flex items-center gap-space-xs"><img alt="Bayt Al Rawdah Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBWZEx2rKEdd0uFkpPyMs2FGh_QUz1b2nvqss2QE6MzDDWG3jLNJTgp4ER4Pn9kJ3rMfVOeH6vJo6DiXw7a0nUeXwuQeIlQUX_rsynVTDV5wCbOeSHoiWXL8x15wGqck3PYx5jAFnJDPg1GmPtrx9O7Cx3mMShy6RZuoF6f5rZztQYxKKfjs8jyjwvAloBWXBH_Ihn-Ok5liMmTkLSzEOTOkBlnp7ayZd95-JjFCHW25A"/><span class="font-headline-sm text-headline-sm font-semibold tracking-wider text-primary">BAYT AL RAWDAH</span></div><div class="flex items-center gap-space-xs"><button aria-label="Wishlist" class="relative w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-2 right-2 w-4 h-4 bg-primary text-on-primary font-label-md text-[10px] leading-none rounded-full flex items-center justify-center">3</span></button><button aria-label="Shopping Bag" class="relative w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-2 right-2 w-4 h-4 bg-secondary text-on-secondary font-label-md text-[10px] leading-none rounded-full flex items-center justify-center">2</span></button><div class="pl-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM9TaB-79eMWE4FjJgv_-rcWg1gU4sdRiEdUOR59QyRt8vR05NsIcufLBbeTxJNale612lcmZ--NhL2H_DHPY2psf2vn1zNhM4BX0ZGWeb4ig8CnT1JwylOexpYECGU7qHSCmvO5019zCqP0hcI3qBTP3nvy0kVfim9wJnv_NbgP9dHI13AP1bZYYtD1wbiR3iCwggzX_bO-_4YCyWf1Dw21-Hlpg71dlps2Lxj-mg"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full bg-surface pt-24 pb-20"><div class="flex flex-col w-full">
+<!-- Subtle Breadcrumb Strip -->
+<div class="px-margin py-3 bg-surface-container-low flex items-center gap-1.5 overflow-x-auto whitespace-nowrap scrollbar-none">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[13px]">home</span>
+      Home
+    </a>
+<span class="text-on-surface-variant/40 text-[10px] font-bold">/</span>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">All Fragrances</a>
+<span class="text-on-surface-variant/40 text-[10px] font-bold">/</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Santal Nocturne (Extrait)</span>
+</div>
+<!-- Interactive Gallery Section -->
+<section class="relative w-full px-margin pt-4 pb-2">
+<!-- Main Image Display Container -->
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container shadow-md group">
+<!-- Image with visual prompt inspired by flacon on warm travertine stone -->
+<img alt="Santal Nocturne Extrait de Parfum" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Aurelia Santal Nocturne luxury ribbed glass perfume flacon with warm golden amber liquid and brushed bronze cap sitting majestically on an unpolished beige travertine stone slab, surrounded by dried botanical stems, eucalyptus leaves, and fluffy bunny tail grass in soft warm natural sunlight, editorial still life luxury perfume studio photograph" id="main-flacon-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvWMrUEXxdPbKr66z5JpRKE-PBFZXdxHsNPfxbviCcT8SRFlpTskoMZ-ZMG9SSRz1GgQQwW22ItFnWjHkR0NUqEhCgTeBS6ZrGyNNK_eZD8vLNsnCAGG1C1JHlzDQ1eBnT7icwP5RCVkW2a84mL25nWYPcRXq9kKzyiu6lgmPjLZEDPjZCMFfiTV7h5JhL24ZaYpFyxMsIOREpinXBRbpsL_1WcapSKPhwRITg4myP"/>
+<!-- Floating Badges Top Left -->
+<div class="absolute top-3 left-3 flex flex-col gap-1.5 pointer-events-none">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 text-on-primary backdrop-blur-md font-label-md text-label-md tracking-wider uppercase font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-secondary-fixed">workspace_premium</span>
+          Bestseller
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 text-on-surface backdrop-blur-md font-label-md text-[10px] tracking-wide font-medium shadow-sm">
+          32% Extrait Concentration
+        </span>
+</div>
+<!-- Action Floating Buttons Top Right -->
+<div class="absolute top-3 right-3 flex flex-col gap-2">
+<button aria-label="Save to Wishlist" class="w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface shadow-sm active:scale-90 transition-all hover:bg-surface-container-lowest" id="wishlist-btn">
+<span class="material-symbols-outlined text-[20px] transition-colors" id="wishlist-icon">favorite</span>
+</button>
+<button aria-label="Expand image" class="w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface shadow-sm active:scale-90 transition-all hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[20px]">fullscreen</span>
+</button>
+</div>
+<!-- Live Scent Atmospheric Audio Micro-Pill -->
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/80 backdrop-blur-md text-on-primary font-label-md text-[10px] tracking-wider uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span>
+        Batch #042 • Bottled Dec 2024
+      </div>
+<!-- Image Index Pill Bottom Right -->
+<div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md tracking-widest font-semibold shadow-sm">
+<span id="active-slide-idx">1</span> / 4
+      </div>
+</div>
+<!-- Thumbnails Gallery Strip -->
+<div class="grid grid-cols-4 gap-2.5 mt-3">
+<button class="gallery-thumb relative aspect-square rounded-lg overflow-hidden bg-surface-container-high ring-2 ring-secondary shadow-sm transition-all" onclick="setSlide(1, this)">
+<img alt="Flacon front" class="w-full h-full object-cover" data-alt="Close up front view of ribbed flacon with golden brass cap and fine textured paper label on warm travertine stone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB4qAGlHYvnup2Almdj8rIoQoBvx3mPwWIXV1PU6a40hQhoWHsYong-7s6-AkceR1g5ZO-FiU1LEts9zWMlPbGSSRCOeyPX9ZN5cOpJ-rijlgY7CBqtNNMr7Sj4EhVbwuBcBp5tkpioMEFNIeTsoQLSs6MwpRL6olwxntIoGMXkFGpKjW9mC4ngRURBu4DJJL3rL15KI2h7-3nBtlqFix7u_9F48OlP3VTm_rxaNRN"/>
+</button>
+<button class="gallery-thumb relative aspect-square rounded-lg overflow-hidden bg-surface-container-high opacity-70 hover:opacity-100 transition-all" onclick="setSlide(2, this)">
+<img alt="Raw Notes" class="w-full h-full object-cover" data-alt="Artisanal raw perfume ingredients including sandalwood bark chips, dried saffron threads, iris roots, and smoked natural resins on unglazed ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoUw6PujdKgQlpy5fLFRG12ojHq8KmlbC0dkAYlVnsI6ZcOkH4cGs4P3GlWSAmSL6sOrDIxutfo4otNUeNIm0TMkIJ1ln206FBXKSe9BrAD0kHKqbF9ZowanuSxF8nnUO6QyczndMrxJ2kAn8P5949t8U2mGvjI8kez8Nct7uBfi01to9Z6xuTyZajyWuVZisLKAvwDM_2a3z2bk9iQTuw4wTWiIJW75Q5WdgsaBJ_"/>
+</button>
+<button class="gallery-thumb relative aspect-square rounded-lg overflow-hidden bg-surface-container-high opacity-70 hover:opacity-100 transition-all" onclick="setSlide(3, this)">
+<img alt="Spritz Mist" class="w-full h-full object-cover" data-alt="Delicate fine fragrance vapor spritz mist emerging from gold atomiser nozzle captured against warm dramatic sunbeam in Parisian style atelier" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyydPZobUZ-QV3-T5Klz3ppO1jB4GRfa7nIqsli57LAlihcz25HbfKRJZhjP7HcUFceMBjkC83aSjPsvai6xtrToQjtsDNYUMZmu5XmGGhV6Wibqu2Wi3KqEmapnOnj47Fjr_NGAhQ4DFIKKMXdaKzOqqeExZ04Aqkf-pllCKl1ezIpWBk_Yutb_USu0ZciocE99H7ftPoOdMPBXBbpEibBnkQTrj1dmHbQtWrpRMy"/>
+</button>
+<button class="gallery-thumb relative aspect-square rounded-lg overflow-hidden bg-surface-container-high opacity-70 hover:opacity-100 transition-all" onclick="setSlide(4, this)">
+<img alt="Luxury Packaging" class="w-full h-full object-cover" data-alt="Rigid luxury handcrafted dark charcoal presentation box with embossed gold foil seal and velvet molded interior cradle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNECotCQ8TtgxNfJqSv40GQb91sO2ArproyO6SSN8oK1OMxuIFFnpP-ukRfLT9QeF1JyyrzZDkM2HBNptyosvbN0RjOZBAaNVbULtSNKIULYd_1unm1A23gVpYe7MpiELldtyrFwwkYoHNvnUDxVfXnxeF4OvTj-EiEv1utctacq-bWIj_s40CwsNYWWHNch1znVpWggB0SNCM7N98ziJJfGXQ7WUw6uWe2Yrmpi-W"/>
+</button>
+</div>
+</section>
+<!-- Product Details Header -->
+<section class="px-margin pt-4 pb-2 flex flex-col">
+<!-- Brand Lineage -->
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">spa</span>
+<span class="font-label-md text-label-md uppercase tracking-[0.14em] font-semibold text-secondary">Bayt Al Rawdah • Private Reserve</span>
+</div>
+<!-- Title & Subtitle -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mt-1 tracking-tight">Santal Nocturne</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-snug">
+      Handcrafted Artisanal Extrait with Pure Vintage Mysore Sandalwood, Papyrus &amp; Black Ambergris.
+    </p>
+<!-- Social Proof & Rating Breakdown -->
+<div class="flex items-center justify-between mt-3 py-2 px-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-1.5">
+<div class="flex text-secondary items-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-price-md text-price-md text-on-surface ml-0.5">4.9</span>
+<a class="font-label-md text-label-md text-secondary underline underline-offset-2 ml-1" href="#reviews-section">
+          (342 Connoisseurs)
+        </a>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+<span>98% Recommend</span>
+</div>
+</div>
+<!-- Pricing Card & Tax / Points -->
+<div class="mt-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-baseline gap-3">
+<span class="font-price-lg text-[26px] text-primary tracking-tight" id="display-price">₹2,499</span>
+<span class="font-body-md text-body-md text-on-surface-variant line-through" id="display-mrp">₹3,499</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md font-bold uppercase tracking-wider">
+          Save 28%
+        </span>
+</div>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-primary font-medium">
+<span class="material-symbols-outlined text-[14px] text-secondary">check_circle</span>
+          Inclusive of all luxury taxes
+        </span>
+<span class="text-on-surface-variant/40">•</span>
+<span class="text-secondary font-medium flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">stars</span>
+          Earn 250 Rawdah Royal Points
+        </span>
+</div>
+<!-- Micro installment pill -->
+<div class="mt-1 pt-2 bg-surface-container-low/70 -mx-4 -mb-4 px-4 py-2.5 rounded-b-xl flex items-center justify-between">
+<span class="font-body-sm text-[11px] text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-secondary">credit_card</span>
+          Or 3 interest-free installments of <strong class="text-primary font-semibold">₹833</strong>
+</span>
+<span class="font-label-md text-[10px] text-on-surface-variant tracking-wider uppercase font-semibold">via UPI / Simpl</span>
+</div>
+</div>
+</section>
+<!-- Flacon Volume Selector -->
+<section class="px-margin pt-4 pb-2">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-lg text-label-lg uppercase tracking-wider text-primary font-semibold">Select Volume</span>
+<span class="font-body-sm text-[11px] text-error font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+        Only 7 flacons left in Batch #042
+      </span>
+</div>
+<!-- Flacon Selection Pills -->
+<div class="grid grid-cols-3 gap-2">
+<!-- 30ml -->
+<button class="size-pill p-3 rounded-lg bg-surface-container-lowest text-left shadow-sm flex flex-col justify-between transition-all" onclick="selectSize(this, 1799, 2499, '30ml')">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">30 ml</div>
+<div class="font-price-md text-price-md text-primary mt-1">₹1,799</div>
+<div class="font-body-sm text-[10px] text-on-surface-variant mt-0.5">Travel Size</div>
+</button>
+<!-- 50ml (Selected) -->
+<button class="size-pill active-size p-3 rounded-lg bg-surface-container-high text-left shadow-sm flex flex-col justify-between transition-all relative" onclick="selectSize(this, 2499, 3499, '50ml')">
+<div class="absolute -top-2 right-2 px-1.5 py-0.2 bg-secondary text-on-secondary rounded-full font-label-md text-[9px] font-bold uppercase tracking-wider">
+          Popular
+        </div>
+<div class="font-label-md text-label-md text-primary font-bold">50 ml</div>
+<div class="font-price-md text-price-md text-primary mt-1 font-bold">₹2,499</div>
+<div class="font-body-sm text-[10px] text-secondary font-semibold mt-0.5">Signature</div>
+</button>
+<!-- 100ml -->
+<button class="size-pill p-3 rounded-lg bg-surface-container-lowest text-left shadow-sm flex flex-col justify-between transition-all" onclick="selectSize(this, 4299, 5899, '100ml')">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">100 ml</div>
+<div class="font-price-md text-price-md text-primary mt-1">₹4,299</div>
+<div class="font-body-sm text-[10px] text-on-surface-variant mt-0.5">Grand Flacon</div>
+</button>
+</div>
+<!-- Discovery Sample Banner -->
+<div class="mt-3 p-3 rounded-lg bg-secondary-container/30 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">science</span>
+</div>
+<div>
+<p class="font-title-md text-[13px] text-primary">Unsure? Sample the Extract First</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Order 2ml Luxury Discovery Vial for ₹199</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-[11px] font-semibold tracking-wide uppercase hover:bg-primary/90 active:scale-95 transition-all">
+        Add Vial
+      </button>
+</div>
+</section>
+<!-- Quantity Stepper & Instant Purchase Actions -->
+<section class="px-margin pt-3 pb-3 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<!-- Quantity Counter -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg shadow-sm px-2 py-1">
+<button aria-label="Decrease quantity" class="w-8 h-9 flex items-center justify-center text-on-surface hover:text-secondary active:scale-90" onclick="changeQty(-1)">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-8 text-center font-price-md text-price-md text-primary" id="qty-count">1</span>
+<button aria-label="Increase quantity" class="w-8 h-9 flex items-center justify-center text-on-surface hover:text-secondary active:scale-90" onclick="changeQty(1)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Add To Bag Primary -->
+<button class="flex-1 h-12 bg-primary text-on-primary rounded-lg font-label-lg text-label-lg tracking-wider uppercase font-semibold flex items-center justify-center gap-2 shadow-sm active:scale-[0.99] transition-all hover:bg-primary-container" id="add-to-bag-cta" onclick="triggerBagSuccess()">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">shopping_bag</span>
+<span>Add To Bag</span>
+</button>
+</div>
+<!-- Buy Now Express Secondary Action -->
+<button class="w-full h-12 bg-secondary text-on-secondary rounded-lg font-label-lg text-label-lg tracking-wider uppercase font-semibold flex items-center justify-center gap-2 shadow-sm active:scale-[0.99] transition-all">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span>Express Checkout (Buy Now)</span>
+</button>
+</section>
+<!-- Pincode Checker & Delivery Promise -->
+<section class="px-margin py-2">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">local_shipping</span>
+          Estimated Delivery
+        </span>
+<span class="font-body-sm text-[11px] text-secondary font-medium">Standard Dispatch: 24h</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex-1 relative">
+<input class="w-full h-11 px-3.5 bg-surface-container-low rounded-lg text-primary font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-secondary" id="pincode-input" maxlength="6" placeholder="Enter 6-digit Pincode" type="text" value="400001"/>
+<button class="absolute right-3 top-3 text-on-surface-variant/50 hover:text-on-surface" onclick="clearPin()">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+</button>
+</div>
+<button class="h-11 px-4 bg-surface-container-highest text-primary rounded-lg font-label-md text-label-md font-semibold tracking-wider uppercase hover:bg-surface-variant active:scale-95 transition-all" onclick="checkPincode()">
+          Check
+        </button>
+</div>
+<!-- Dynamic Response Badge -->
+<div class="flex items-start gap-2 pt-1 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">verified</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[13px] text-primary">Delivering to Mumbai, 400001 by Friday</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Free Insured Courier | Cash on Delivery available</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Olfactory Notes Pyramid -->
+<section class="px-margin pt-6 pb-2">
+<div class="text-center mb-5">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.16em] font-semibold">Sensory Architecture</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-1">Fragrance Notes Pyramid</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Macerated over 180 days in French glass carboys</p>
+</div>
+<div class="space-y-3">
+<!-- Top Notes -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex gap-3.5 items-start">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">air</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold">Top Opening</h3>
+<span class="font-body-sm text-[11px] text-on-surface-variant">First 15-30 Mins</span>
+</div>
+<p class="font-body-md text-body-md text-primary mt-1 font-medium">Guatemalan Cardamom, Italian Bergamot &amp; Golden Saffron Thread</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Crisp, luminous, sparkling spice evoking a cool desert dawn.</p>
+</div>
+</div>
+<!-- Heart Notes -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex gap-3.5 items-start">
+<div class="w-10 h-10 rounded-full bg-secondary-container/60 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">psychology_alt</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold">Heart / Middle</h3>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Hours 1 to 5</span>
+</div>
+<p class="font-body-md text-body-md text-primary mt-1 font-medium">Florentine Iris Butter, Ceylon Cinnamon &amp; Smoked Papyrus</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">A powdery, velvety veil of rich parchment and meditative temple smoke.</p>
+</div>
+</div>
+<!-- Base Notes -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex gap-3.5 items-start">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">forest</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold">Base / Drydown</h3>
+<span class="font-body-sm text-[11px] text-secondary font-semibold">12+ Hours Aura</span>
+</div>
+<p class="font-body-md text-body-md text-primary mt-1 font-medium">Vintage Mysore Sandalwood (1998), Pure Ambergris &amp; Wild Vetiver</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Creamy, sacred woodiness infused with mineral warmth that clings to skin.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Olfactory Performance & Visual Meters -->
+<section class="px-margin pt-4 pb-2">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Performance Profile</h3>
+<!-- Longevity Meter -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">schedule</span>
+            Longevity on Skin
+          </span>
+<span class="text-primary font-bold">12+ Hours (Exceptional)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 95%;"></div>
+</div>
+</div>
+<!-- Sillage Meter -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">waves</span>
+            Sillage &amp; Projection
+          </span>
+<span class="text-primary font-bold">Intimate Aura (6 ft)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-secondary" style="width: 82%;"></div>
+</div>
+</div>
+<!-- Chips: Season & Occasion -->
+<div class="pt-2 flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-[11px] text-on-surface-variant w-20 shrink-0 font-medium">Best Season:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-md text-[10px] font-semibold">Autumn</span>
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-md text-[10px] font-semibold">Winter Nights</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-md text-[10px] font-semibold">Monsoon</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-[11px] text-on-surface-variant w-20 shrink-0 font-medium">Occasion:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-md text-[10px] font-semibold">Private Dinners</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-md text-[10px] font-semibold">Gala &amp; Black Tie</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-md text-[10px] font-semibold">Meditation</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Luxury Accordion Details -->
+<section class="px-margin pt-4 pb-2">
+<div class="space-y-2">
+<!-- Accordion 1 -->
+<details class="group rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden" open="">
+<summary class="flex items-center justify-between p-4 cursor-pointer list-none select-none">
+<span class="font-headline-sm text-[16px] text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">history_edu</span>
+            Olfactory Story &amp; Atelier Heritage
+          </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-1 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Inspired by midnight walks through sacred palace courtyards where sandalwood oil was burned in bronze censers. Santal Nocturne balances the sacred austerity of sustainably harvested aged Santalum Album with the hypnotic sensuality of raw sea ambergris. Each flacon is hand-filled and numbered at our atelier.
+        </div>
+</details>
+<!-- Accordion 2 -->
+<details class="group rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<summary class="flex items-center justify-between p-4 cursor-pointer list-none select-none">
+<span class="font-headline-sm text-[16px] text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">flare</span>
+            How to Wear &amp; Layering Rituals
+          </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-1 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Spray generously on warm pulse zones: the hollow of your neck, inner wrists, and behind earlobes. Because of our 32% pure Extrait concentration, avoid rubbing wrists together to prevent crushing delicate saffron top notes. For an intoxicating nocturnal profile, layer atop <strong>Pure Taif Rose Attar</strong>.
+        </div>
+</details>
+<!-- Accordion 3 -->
+<details class="group rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<summary class="flex items-center justify-between p-4 cursor-pointer list-none select-none">
+<span class="font-headline-sm text-[16px] text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+            Try-Before-You-Open Guarantee
+          </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-1 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Every full bottle order includes a complimentary matching 2ml vial inside the delivery carton. Test the miniature vial on your skin for 48 hours. If the fragrance does not resonate with you, simply return the unopened, sealed full-sized presentation flacon for a 100% full refund with complimentary pickup.
+        </div>
+</details>
+</div>
+</section>
+<!-- Trust Badges Row -->
+<section class="px-margin pt-4 pb-2">
+<div class="grid grid-cols-2 gap-2.5">
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0">verified</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">IFRA Certified</h4>
+<p class="font-body-sm text-[10px] text-on-surface-variant">Highest global safety standards</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0">lock_clock</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Try-At-Home</h4>
+<p class="font-body-sm text-[10px] text-on-surface-variant">Includes sealed test vial</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0">local_shipping</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Express Transit</h4>
+<p class="font-body-sm text-[10px] text-on-surface-variant">Insured bubble-cradle box</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[24px] text-secondary shrink-0">award_star</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Direct Distillery</h4>
+<p class="font-body-sm text-[10px] text-on-surface-variant">Zero intermediary dilution</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Pairings / You May Also Like -->
+<section class="pt-6 pb-2">
+<div class="px-margin flex items-center justify-between mb-3">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest font-semibold">Harmonious Pairings</span>
+<h3 class="font-headline-md text-headline-md text-primary">You May Also Like</h3>
+</div>
+<a class="font-label-md text-label-md text-secondary underline uppercase tracking-wider font-semibold" href="#">View All</a>
+</div>
+<!-- Horizontal Swipe Carousel -->
+<div class="flex gap-3 px-margin overflow-x-auto pb-3 scrollbar-none">
+<!-- Recommendation Card 1 -->
+<div class="w-48 shrink-0 rounded-xl bg-surface-container-lowest p-2.5 shadow-sm flex flex-col justify-between">
+<div class="relative w-full aspect-[3/4] rounded-lg overflow-hidden bg-surface-container mb-2">
+<img alt="Rose Damascena" class="w-full h-full object-cover" data-alt="Bayt Al Rawdah Rose Damascena luxury perfume bottle with blushing pink nectar and gold cap resting against fresh damask rose petals" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_DdY7m9JaU2h33sq8lqcdTtrjI2jjbZJ_7lBI0wISzl-mAo_RsMJIXJh7aDwzoLGLxktjuSKNOZKyxlvWCQNfCQv7DIUKqefgnQqMrUUly8tC6RowPLezMxmMpnXJlIY8gphatr2_ZbPHu3QinhfqmOdMrgZQGgEWcWjb2t9XXgNvRDr57j1F9AQTt3UWfWTOcwAvCU3vLTqVyhp1m59fuph114YfR512CgIQvygH"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/90 font-label-md text-[9px] font-semibold text-primary uppercase">Pure Rose</span>
+</div>
+<div>
+<span class="font-label-md text-[10px] uppercase text-on-surface-variant font-medium">Extrait de Parfum</span>
+<h4 class="font-headline-sm text-[15px] text-primary truncate mt-0.5">Rose Damascena</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant truncate">Taif Rose, Honey &amp; Oud</p>
+<div class="flex items-center justify-between mt-2 pt-1 border-t-0">
+<span class="font-price-md text-price-md text-primary">₹2,199</span>
+<button aria-label="Add Rose Damascena" class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Recommendation Card 2 -->
+<div class="w-48 shrink-0 rounded-xl bg-surface-container-lowest p-2.5 shadow-sm flex flex-col justify-between">
+<div class="relative w-full aspect-[3/4] rounded-lg overflow-hidden bg-surface-container mb-2">
+<img alt="Bakhoor Imperial" class="w-full h-full object-cover" data-alt="Deep brown tinted glass perfume flacon Bakhoor Imperial standing on raw dark agarwood log with gentle ambient mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALeqmchkNWagW6g3Ge-GPV1c5YU9Uo0JRgwT8e_C3pECDm7hZBZ-Z1aobdD4pk0kRgFn_-gGWQjdlMkgEfxxTVUUtCn68WdqZTc5M9qmwmjnVSkHbXFrSIF3T2sIkWYs-kJceltbg9M1bqslVFk3mPKPwuyG8VRwL92yUjgQe6Oho3aVnTFXZBqYOdzZ2kzlHQOICKrUzl_lofePl5sPyP33CAwtJocSRlQaC2tfIM"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/90 font-label-md text-[9px] font-semibold text-primary uppercase">Smoky Oud</span>
+</div>
+<div>
+<span class="font-label-md text-[10px] uppercase text-on-surface-variant font-medium">Extrait de Parfum</span>
+<h4 class="font-headline-sm text-[15px] text-primary truncate mt-0.5">Bakhoor Imperial</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant truncate">Smoked Frankincense &amp; Leather</p>
+<div class="flex items-center justify-between mt-2 pt-1 border-t-0">
+<span class="font-price-md text-price-md text-primary">₹2,799</span>
+<button aria-label="Add Bakhoor Imperial" class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Recommendation Card 3 -->
+<div class="w-48 shrink-0 rounded-xl bg-surface-container-lowest p-2.5 shadow-sm flex flex-col justify-between">
+<div class="relative w-full aspect-[3/4] rounded-lg overflow-hidden bg-surface-container mb-2">
+<img alt="Amber Royale" class="w-full h-full object-cover" data-alt="Amber tinted flacon titled Amber Royale surrounded by vanilla bean pods and golden caramel resin chunks on light travertine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASmm0FK0M_520ZuzLlF34YPbs5ISJ9cLSOsjMheGQnj8Mbiv2lIuAP5oJrHtTVXtb4HXH0rA-5L6mCNZU5dosdJi4-8MUlW9OYwbVk0Ze1s4zB7fz2NoOMnE4EpZmeegmpB0oDt3pu3_MlxlTAgJvnOgfoUL08Q7SbWsbVRI3QkSB3am00ljrVWrqksVW3KN0cSnMPGINKAYHKf2-9kjCkv5Z0ybhhdi5TVDtLmDfu"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/90 font-label-md text-[9px] font-semibold text-primary uppercase">Gourmand</span>
+</div>
+<div>
+<span class="font-label-md text-[10px] uppercase text-on-surface-variant font-medium">Extrait de Parfum</span>
+<h4 class="font-headline-sm text-[15px] text-primary truncate mt-0.5">Amber Royale</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant truncate">Madagascan Vanilla &amp; Benzoin</p>
+<div class="flex items-center justify-between mt-2 pt-1 border-t-0">
+<span class="font-price-md text-price-md text-primary">₹2,599</span>
+<button aria-label="Add Amber Royale" class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Reviews Section -->
+<section class="px-margin pt-4 pb-8" id="reviews-section">
+<div class="flex items-center justify-between mb-4">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest font-semibold">Customer Testimonials</span>
+<h3 class="font-headline-md text-headline-md text-primary">Connoisseur Feedback</h3>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-primary font-label-md text-label-md font-semibold tracking-wider uppercase hover:bg-surface-variant active:scale-95 transition-all">
+        Write Review
+      </button>
+</div>
+<!-- Rating Breakdown Card -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm mb-4">
+<div class="flex items-center gap-4">
+<div class="text-center shrink-0 pr-4">
+<div class="font-headline-lg-mobile text-[36px] text-primary font-bold leading-none">4.9</div>
+<div class="flex text-secondary mt-1 justify-center">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-body-sm text-[10px] text-on-surface-variant mt-0.5 block">342 ratings</span>
+</div>
+<!-- Rating Progress Bars -->
+<div class="flex-1 space-y-1">
+<div class="flex items-center gap-2 text-[10px] font-label-md text-on-surface-variant">
+<span class="w-3">5★</span>
+<div class="flex-1 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 88%;"></div>
+</div>
+<span class="w-6 text-right">88%</span>
+</div>
+<div class="flex items-center gap-2 text-[10px] font-label-md text-on-surface-variant">
+<span class="w-3">4★</span>
+<div class="flex-1 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 9%;"></div>
+</div>
+<span class="w-6 text-right">9%</span>
+</div>
+<div class="flex items-center gap-2 text-[10px] font-label-md text-on-surface-variant">
+<span class="w-3">3★</span>
+<div class="flex-1 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 2%;"></div>
+</div>
+<span class="w-6 text-right">2%</span>
+</div>
+<div class="flex items-center gap-2 text-[10px] font-label-md text-on-surface-variant">
+<span class="w-3">2★</span>
+<div class="flex-1 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 1%;"></div>
+</div>
+<span class="w-6 text-right">1%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Verified Reviews List -->
+<div class="space-y-3">
+<!-- Review 1 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container font-label-md font-bold flex items-center justify-center text-xs">
+              AK
+            </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-md text-[14px] text-primary">Arjun K.</h4>
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span>
+</div>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Mumbai • Verified Buyer</span>
+</div>
+</div>
+<span class="font-body-sm text-[10px] text-on-surface-variant">3 days ago</span>
+</div>
+<div class="flex text-secondary mt-2">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-sm text-[14px] text-primary mt-1">The sandalwood drydown is pure divinity.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-snug">
+          I am extremely particular about Mysore sandalwood because so many brands use synthetic Javanol. Santal Nocturne has that unmistakable creamy, buttery depth that stays alive on clothing even after 24 hours. The initial cardamom blast is breathtaking.
+        </p>
+</div>
+<!-- Review 2 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container text-primary font-label-md font-bold flex items-center justify-center text-xs">
+              ZM
+            </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-md text-[14px] text-primary">Zainab M.</h4>
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span>
+</div>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Bengaluru • Verified Buyer</span>
+</div>
+</div>
+<span class="font-body-sm text-[10px] text-on-surface-variant">1 week ago</span>
+</div>
+<div class="flex text-secondary mt-2">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-sm text-[14px] text-primary mt-1">The try-before-open sample vial gave me full confidence.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-snug">
+          I tested the complimentary 2ml sample for two days before cutting the ribbon on the big bottle. Received 4 unsolicited compliments at a gallery reception!
+        </p>
+</div>
+</div>
+</section>
+<!-- Sticky Floating Bottom Add-To-Cart Bar for Quick Conversions -->
+<div class="sticky bottom-16 w-full z-40 px-margin py-2 bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(28,28,28,0.06)] flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img alt="Santal Nocturne Mini" class="w-full h-full object-cover" data-alt="Small thumbnail preview of Santal Nocturne perfume flacon with warm gold cap on stone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0QGC598hIVEuGcFKJNf52R_HhFZw9ME1hAV0uDw9UCbf9wA3tUMamOIv0AHIFiexPd5GwSUmzrh5j6e2GHXdcWrPAYOsDjhweSs49kUIrTJ0shSkBUGeDQbziMKC5F88Sp_iJKiWDv5waUvTVYteyMb0aWKrPOKDbq_WfsGrt4z4pgIY_26b0KIAq1C4WgrRvh12QHsKoq8oD4qNXmFdJkmoIC6bvq0f0Q0VnkYLc"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-label-lg text-[13px] text-primary font-bold truncate leading-tight" id="sticky-title">Santal Nocturne</h4>
+<div class="flex items-center gap-1.5">
+<span class="font-body-sm text-[11px] text-on-surface-variant" id="sticky-size">50ml</span>
+<span class="text-on-surface-variant/40 text-[10px]">•</span>
+<span class="font-price-md text-[13px] text-secondary font-bold" id="sticky-price">₹2,499</span>
+</div>
+</div>
+</div>
+<button class="h-10 px-5 bg-primary text-on-primary rounded-lg font-label-md text-label-md font-semibold tracking-wider uppercase flex items-center gap-1.5 shrink-0 active:scale-95 transition-all shadow-sm" onclick="triggerBagSuccess()">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+</div>
+</div>
+<script>
+  // Interactive Quantity Stepper
+  let currentQty = 1;
+  function changeQty(delta) {
+    currentQty = Math.max(1, currentQty + delta);
+    document.getElementById('qty-count').textContent = currentQty;
+  }
+
+  // Gallery Thumbnail Switcher
+  function setSlide(index, el) {
+    document.getElementById('active-slide-idx').textContent = index;
+    document.querySelectorAll('.gallery-thumb').forEach(thumb => {
+      thumb.classList.remove('ring-2', 'ring-secondary', 'opacity-100');
+      thumb.classList.add('opacity-70');
+    });
+    el.classList.add('ring-2', 'ring-secondary', 'opacity-100');
+    el.classList.remove('opacity-70');
+  }
+
+  // Size Selector pill toggle
+  function selectSize(element, price, mrp, sizeLabel) {
+    document.querySelectorAll('.size-pill').forEach(pill => {
+      pill.classList.remove('active-size', 'bg-surface-container-high');
+      pill.classList.add('bg-surface-container-lowest');
+    });
+    element.classList.add('active-size', 'bg-surface-container-high');
+    element.classList.remove('bg-surface-container-lowest');
+
+    // Update prices in view
+    document.getElementById('display-price').textContent = '₹' + price.toLocaleString('en-IN');
+    document.getElementById('display-mrp').textContent = '₹' + mrp.toLocaleString('en-IN');
+    document.getElementById('sticky-price').textContent = '₹' + price.toLocaleString('en-IN');
+    document.getElementById('sticky-size').textContent = sizeLabel;
+  }
+
+  // Wishlist Heart Toggle
+  const wishlistBtn = document.getElementById('wishlist-btn');
+  const wishlistIcon = document.getElementById('wishlist-icon');
+  let isWishlisted = false;
+  wishlistBtn.addEventListener('click', () => {
+    isWishlisted = !isWishlisted;
+    if (isWishlisted) {
+      wishlistIcon.style.fontVariationSettings = "'FILL' 1";
+      wishlistIcon.classList.add('text-error');
+    } else {
+      wishlistIcon.style.fontVariationSettings = "'FILL' 0";
+      wishlistIcon.classList.remove('text-error');
+    }
+  });
+
+  // Pincode clear & verify simulation
+  function clearPin() {
+    document.getElementById('pincode-input').value = '';
+    document.getElementById('pincode-input').focus();
+  }
+
+  function checkPincode() {
+    const val = document.getElementById('pincode-input').value;
+    if (val.length === 6) {
+      alert('✓ Express Insured Courier is available for ' + val + ' (Delivery in 2 business days)');
+    } else {
+      alert('Please enter a valid 6-digit postal code');
+    }
+  }
+
+  // Add to Bag micro-feedback
+  function triggerBagSuccess() {
+    const cta = document.getElementById('add-to-bag-cta');
+    const prevHtml = cta.innerHTML;
+    cta.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary-fixed">check_circle</span> Added to Royal Bag';
+    cta.classList.add('bg-secondary');
+    setTimeout(() => {
+      cta.innerHTML = prevHtml;
+      cta.classList.remove('bg-secondary');
+    }, 1800);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(28,28,28,0.05)]" data-active-classes="text-primary font-semibold relative after:content-[''] after:absolute after:top-1 after:w-1.5 after:h-1.5 after:rounded-full after:bg-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-md text-[10px] leading-tight tracking-normal">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="collections" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-md text-[10px] leading-tight tracking-normal">Collections</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="scent-quiz" href="#"><span class="material-symbols-outlined text-[22px]">spa</span><span class="font-label-md text-[10px] leading-tight tracking-normal">Scent Quiz</span></a><a class="relative flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="wishlist" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute -top-1 -right-2 px-1 min-w-[14px] h-[14px] bg-primary text-on-primary text-[9px] font-label-md rounded-full flex items-center justify-center">3</span></div><span class="font-label-md text-[10px] leading-tight tracking-normal">Wishlist</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="account" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="font-label-md text-[10px] leading-tight tracking-normal">Account</span></a></div></nav></body></html>

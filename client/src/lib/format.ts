@@ -1,0 +1,2 @@
+export const formatINR = (n: number) => `₹${n.toLocaleString("en-IN")}`;
+export const formatDate = (iso?: string | null) => iso ? new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";

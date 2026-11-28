@@ -15,10 +15,10 @@ export default function AccountPage() {
               <div className="bg-surface-container-lowest rounded-2xl p-6 shadow-sm sticky top-32">
                 <div className="flex items-center gap-4 mb-6">
                   <div className="w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center text-primary"><span className="material-symbols-outlined text-[28px]">person</span></div>
-                  <div className="min-w-0"><p className="font-label-md text-label-md text-secondary uppercase tracking-wider font-semibold">Patron Account</p><p className="font-title-md text-title-md text-primary truncate">{user?.firstName} {user?.lastName}</p></div>
+                  <div className="min-w-0"><p className="font-label-md text-label-md text-secondary uppercase tracking-wider font-semibold">My Account</p><p className="font-title-md text-title-md text-primary truncate">{user?.firstName} {user?.lastName}</p></div>
                 </div>
                 <nav className="flex flex-col gap-1">
-                  {[{href:"/account",icon:"person",label:"Dashboard"},{href:"/orders",icon:"orders",label:"My Orders"},{href:"/addresses",icon:"location_on",label:"Saved Addresses"},{href:"/wishlist",icon:"favorite",label:"Private Reserve"},{href:"/cart",icon:"shopping_bag",label:"Fragrance Bag"}].map((i)=>(
+                  {[{href:"/account",icon:"person",label:"Dashboard"},{href:"/orders",icon:"orders",label:"My Orders"},{href:"/addresses",icon:"location_on",label:"Saved Addresses"},{href:"/wishlist",icon:"favorite",label:"Wishlist"},{href:"/cart",icon:"shopping_bag",label:"Cart"}].map((i)=>(
                     <Link key={i.href} href={i.href} className={`flex items-center gap-3 px-3 py-2.5 rounded-lg font-body-sm text-body-sm transition-colors ${i.href==="/account"?"bg-surface-container text-primary font-semibold":"text-on-surface-variant hover:bg-surface-container-low hover:text-primary"}`}><span className="material-symbols-outlined text-[18px]">{i.icon}</span>{i.label}</Link>
                   ))}
                 </nav>
@@ -35,17 +35,17 @@ export default function AccountPage() {
                   <p className="font-body text-body-sm md:text-body-md text-on-surface-variant truncate">{user?.email}</p>
                 </div>
                 <div className="hidden md:flex items-center gap-3">
-                  <div className="bg-surface-container-low rounded-xl px-4 py-3 text-center"><p className="font-label-md text-label-md text-on-surface-variant uppercase">Tier</p><p className="font-title-md text-title-md text-primary">Patron</p></div>
-                  <div className="bg-surface-container-low rounded-xl px-4 py-3 text-center"><p className="font-label-md text-label-md text-on-surface-variant uppercase">Access</p><p className="font-title-md text-title-md text-secondary">Active</p></div>
+                  <div className="bg-surface-container-low rounded-xl px-4 py-3 text-center"><p className="font-label-md text-label-md text-on-surface-variant uppercase">Member since</p><p className="font-title-md text-title-md text-primary">{user?.createdAt ? new Date(user.createdAt).getFullYear() : "—"}</p></div>
+                  <div className="bg-surface-container-low rounded-xl px-4 py-3 text-center"><p className="font-label-md text-label-md text-on-surface-variant uppercase">Account</p><p className="font-title-md text-title-md text-secondary">Active</p></div>
                 </div>
               </section>
 
               <section className="bg-surface-container-lowest rounded-xl md:rounded-2xl shadow-sm overflow-hidden">
                 {[
-                  { href: "/orders", icon: "orders", label: "My Orders & Dispatches", sub: "Track, review, and reorder your fragrances" },
+                  { href: "/orders", icon: "orders", label: "My Orders", sub: "Review and reorder your fragrances" },
                   { href: "/addresses", icon: "location_on", label: "Saved Addresses", sub: "Manage delivery locations" },
-                  { href: "/wishlist", icon: "favorite", label: "Private Reserve", sub: "Your saved formulations" },
-                  { href: "/cart", icon: "shopping_bag", label: "Fragrance Bag", sub: "Review items before checkout" },
+                  { href: "/wishlist", icon: "favorite", label: "Wishlist", sub: "Perfumes you saved for later" },
+                  { href: "/cart", icon: "shopping_bag", label: "Cart", sub: "Review items before checkout" },
                 ].map((item, i) => (
                   <Link key={item.href} href={item.href} className={`flex items-center gap-space-md p-space-md md:p-5 hover:bg-surface-container-low transition-colors ${i ? "border-t border-surface-container-high/60" : ""}`}>
                     <div className="w-10 h-10 md:w-11 md:h-11 rounded-full bg-surface-container-low flex items-center justify-center text-secondary"><span className="material-symbols-outlined text-[20px]">{item.icon}</span></div>

@@ -24,9 +24,9 @@ export default function OrdersPage() {
     <PageShell>
       <AuthGuard>
         <section className="px-margin md:px-6 lg:px-12 pt-4 md:pt-10 pb-2 md:max-w-7xl md:mx-auto">
-          <div className="flex items-center gap-space-xs text-secondary mb-1"><span className="material-symbols-outlined text-[16px]">verified</span><span className="font-label-md text-label-md tracking-wider uppercase font-semibold text-secondary">Atelier Dispatch Log</span></div>
+          <div className="flex items-center gap-space-xs text-secondary mb-1"><span className="material-symbols-outlined text-[16px]">verified</span><span className="font-label-md text-label-md tracking-wider uppercase font-semibold text-secondary">Your Orders</span></div>
           <div className="md:flex md:items-end md:justify-between md:gap-6">
-            <div><h1 className="font-headline-lg-mobile md:text-headline-lg text-headline-lg-mobile text-on-surface tracking-tight">My Orders &amp; Dispatches</h1><p className="font-body-md text-body-md text-on-surface-variant mt-1">Handcrafted extraits and signature flacons</p></div>
+            <div><h1 className="font-headline-lg-mobile md:text-headline-lg text-headline-lg-mobile text-on-surface tracking-tight">My Orders</h1><p className="font-body-md text-body-md text-on-surface-variant mt-1">Review your perfume orders and their current status</p></div>
             <div className="hidden md:flex items-center gap-3 mt-4 md:mt-0">
               <div className="bg-surface-container-low px-4 py-2.5 rounded-lg"><span className="font-label-md text-label-md text-on-surface-variant uppercase block">Total Orders</span><span className="font-title-md text-title-md text-primary">{orders.length}</span></div>
               <div className="bg-surface-container-low px-4 py-2.5 rounded-lg"><span className="font-label-md text-label-md text-on-surface-variant uppercase block">In Transit</span><span className="font-title-md text-title-md text-secondary">{counts.transit}</span></div>
@@ -66,7 +66,7 @@ export default function OrdersPage() {
                 <div className="md:col-span-8">
                   {isTransit(order.status) && (
                     <div className="my-2 md:mt-0 p-3 md:p-4 bg-surface-container-low rounded-lg">
-                      <div className="flex items-center justify-between text-on-surface font-body-sm text-body-sm mb-1.5"><span className="flex items-center gap-1.5 font-medium text-secondary"><span className="material-symbols-outlined text-[16px]">local_shipping</span>Expected: {formatDate(order.estimatedDelivery)}</span><span className="text-[11px] text-on-surface-variant font-label-md uppercase tracking-wide">On Schedule</span></div>
+                      <div className="flex items-center justify-between text-on-surface font-body-sm text-body-sm mb-1.5"><span className="flex items-center gap-1.5 font-medium text-secondary"><span className="material-symbols-outlined text-[16px]">local_shipping</span>Expected: {formatDate(order.estimatedDelivery)}</span><span className="text-[11px] text-on-surface-variant font-label-md uppercase tracking-wide">Estimated</span></div>
                       <div className="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden"><div className="bg-secondary h-full rounded-full w-2/3 transition-all duration-700"></div></div>
                     </div>
                   )}
@@ -83,7 +83,7 @@ export default function OrdersPage() {
                 <div className="md:col-span-4 mt-4 md:mt-0 flex flex-col justify-between gap-3">
                   <div className="flex items-center justify-between bg-surface-container-low px-3 py-2.5 md:p-4 rounded-lg"><span className="font-body-sm text-body-sm text-on-surface-variant">Order Total<br className="hidden md:block"/><span className="md:text-[11px]"> ({order.items.length} items incl. taxes)</span></span><span className="font-price-lg text-price-lg text-primary">{formatINR(order.total)}</span></div>
                   <div className="grid grid-cols-2 md:grid-cols-1 gap-2">
-                    <Link href={`/orders/${order.id}`} className="h-11 px-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg font-medium flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform"><span className="material-symbols-outlined text-[18px]">near_me</span><span>Track Dispatch</span></Link>
+                    <Link href={`/orders/${order.id}`} className="h-11 px-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg font-medium flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform"><span className="material-symbols-outlined text-[18px]">near_me</span><span>View Order</span></Link>
                     <Link href={`/orders/${order.id}`} className="h-11 px-3 rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg font-medium hover:bg-surface-container-highest flex items-center justify-center gap-1 active:scale-[0.98] transition-transform"><span>View Details</span><span className="material-symbols-outlined text-[16px]">chevron_right</span></Link>
                   </div>
                 </div>

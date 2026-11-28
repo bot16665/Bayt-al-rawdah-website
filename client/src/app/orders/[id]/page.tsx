@@ -9,7 +9,7 @@ import { formatDate, formatINR } from "@/lib/format";
 import { Order } from "@/types";
 
 const steps = ["PENDING", "CONFIRMED", "PROCESSING", "SHIPPED", "OUT_FOR_DELIVERY", "DELIVERED"] as const;
-const label: Record<string, string> = { PENDING: "Order Confirmed", CONFIRMED: "Confirmed", PROCESSING: "Atelier Blended & Wax-Sealed", SHIPPED: "Handed to Express Courier", OUT_FOR_DELIVERY: "Out for Delivery", DELIVERED: "Delivered to Doorstep" };
+const label: Record<string, string> = { PENDING: "Order Placed", CONFIRMED: "Confirmed", PROCESSING: "Preparing Your Order", SHIPPED: "Shipped", OUT_FOR_DELIVERY: "Out for Delivery", DELIVERED: "Delivered" };
 
 export default function OrderDetailPage() {
   const params = useParams<{ id: string }>();
@@ -56,7 +56,7 @@ export default function OrderDetailPage() {
                           </div>
                           <div className={`min-w-0 flex-1 ${active ? "bg-surface-container-low p-3.5 rounded-lg" : ""}`}>
                             <div className="flex items-center justify-between gap-3"><p className={`font-title-md text-title-md ${active ? "text-primary font-semibold" : "text-on-surface font-medium"}`}>{label[s]}</p><span className="font-body-sm text-body-sm text-on-surface-variant">{active ? formatDate(order.createdAt) : ""}</span></div>
-                            <p className="font-body-sm text-body-sm text-on-surface-variant">{s === "SHIPPED" ? `Tracking: ${order.trackingId || "Pending"}` : s === "DELIVERED" ? "Sealed olfactory delivery confirmation." : "Status updated from atelier dispatch system."}</p>
+                            <p className="font-body-sm text-body-sm text-on-surface-variant">{s === "SHIPPED" ? `Tracking: ${order.trackingId || "Pending"}` : s === "DELIVERED" ? "Your fragrance has been delivered." : "Your order status is updated here as it progresses."}</p>
                           </div>
                         </div>
                       );
@@ -65,7 +65,7 @@ export default function OrderDetailPage() {
                 </section>
 
                 <section className="mx-margin md:mx-0 space-y-3">
-                  <div className="flex items-center justify-between"><h3 className="font-headline-sm text-headline-sm text-on-surface">Artisanal Package Contents</h3><span className="font-label-md text-label-md uppercase tracking-wider text-secondary font-medium">{order.items.length} Items</span></div>
+                  <div className="flex items-center justify-between"><h3 className="font-headline-sm text-headline-sm text-on-surface">Your Fragrances</h3><span className="font-label-md text-label-md uppercase tracking-wider text-secondary font-medium">{order.items.length} Items</span></div>
                   <div className="space-y-2.5">
                     {order.items.map(item => (
                       <div key={item.id} className="flex items-center gap-3 md:gap-4 bg-surface-container-lowest p-3.5 md:p-4 rounded-xl shadow-sm">

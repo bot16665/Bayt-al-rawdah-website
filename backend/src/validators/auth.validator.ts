@@ -16,3 +16,9 @@ export const loginSchema = z.object({
     password: z.string().min(1),
   }),
 });
+
+export const googleAuthSchema = z.object({
+  body: z.object({
+    accessToken: z.string().min(1),
+  }),
+});

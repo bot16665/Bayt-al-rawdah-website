@@ -8,11 +8,24 @@ export const productService = {
     if (query.category) {
       where.category = { slug: query.category };
     }
-    if (query.search) {
-      where.OR = [
-        { name: { contains: query.search, mode: 'insensitive' } },
-        { description: { contains: query.search, mode: 'insensitive' } },
-        { notes: { contains: query.search, mode: 'insensitive' } },
+
+    // Search perfume names, slugs, descriptions, note profiles, badges and categories.
+    const search = query.search?.trim();
+    if (search) {
+      const contains: Prisma.StringFilter = { contains: search, mode: 'insensitive' };
+      where.AND = [
+        ...(where.AND ? (Array.isArray(where.AND) ? where.AND : [where.AND]) : []),
+        {
+          OR: [
+            { name: contains },
+            { slug: contains },
+            { description: contains },
+            { shortDescription: contains },
+            { notes: contains },
+            { badge: contains },
+            { category: { name: contains } },
+          ],
+        },
       ];
     }
     if (query.gender) where.gender = query.gender as any;

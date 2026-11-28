@@ -22,7 +22,8 @@ export async function api<T>(path: string, options: Options = {}): Promise<T> {
 
   const { body, ...rest } = options;
   const payload = body === undefined || body === null || typeof body === "string" || body instanceof FormData ? body : JSON.stringify(body);
-  const res = await fetch(`${API_URL}${path}`, { ...rest, headers, body: payload as BodyInit | null | undefined });
+  // Catalog data changes when products are synced; never serve a stale server cache.
+  const res = await fetch(`${API_URL}${path}`, { cache: 'no-store', ...rest, headers, body: payload as BodyInit | null | undefined });
   const text = await res.text();
   const data = text ? JSON.parse(text) : null;
   if (!res.ok) {

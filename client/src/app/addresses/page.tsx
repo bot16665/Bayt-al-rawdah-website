@@ -38,8 +38,8 @@ export default function AddressesPage() {
     <PageShell>
       <AuthGuard>
         <section className="px-margin md:px-6 lg:px-12 pt-space-sm md:pt-10 pb-space-md md:max-w-7xl md:mx-auto">
-          <div className="flex items-center gap-space-xs text-secondary mb-1"><span className="material-symbols-outlined text-[16px]">location_on</span><span className="font-label-md text-label-md tracking-wider uppercase font-semibold">Address Atelier</span></div>
-          <div className="md:flex md:items-end md:justify-between md:gap-6"><div><h1 className="font-headline-lg-mobile md:text-headline-lg text-headline-lg-mobile text-primary tracking-tight">Saved Addresses</h1><p className="font-body-md text-body-md text-on-surface-variant mt-1">Manage your residential and bespoke gifting delivery locations</p></div></div>
+          <div className="flex items-center gap-space-xs text-secondary mb-1"><span className="material-symbols-outlined text-[16px]">location_on</span><span className="font-label-md text-label-md tracking-wider uppercase font-semibold">Your Addresses</span></div>
+          <div className="md:flex md:items-end md:justify-between md:gap-6"><div><h1 className="font-headline-lg-mobile md:text-headline-lg text-headline-lg-mobile text-primary tracking-tight">Saved Addresses</h1><p className="font-body-md text-body-md text-on-surface-variant mt-1">Manage where your perfume orders are delivered</p></div></div>
         </section>
 
         <section className="px-margin md:px-6 lg:px-12 flex flex-col gap-space-md pb-8 md:pb-16 md:max-w-7xl md:mx-auto">

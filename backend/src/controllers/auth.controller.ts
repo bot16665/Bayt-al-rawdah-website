@@ -17,6 +17,11 @@ export const me = asyncHandler(async (req: Request, res: Response) => {
   res.json({ user });
 });
 
+export const google = asyncHandler(async (req: Request, res: Response) => {
+  const result = await authService.google(req.body);
+  res.json(result);
+});
+
 export const logout = asyncHandler(async (_req: Request, res: Response) => {
   // JWT is stateless; client clears token. Endpoint exists for explicit flow.
   res.json({ success: true });

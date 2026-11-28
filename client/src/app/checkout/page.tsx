@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import Script from "next/script";
 import { useRouter } from "next/navigation";
 import { PageShell } from "@/components/Shell";
 import { AuthGuard } from "@/components/AuthGuard";
@@ -17,6 +18,31 @@ const pincodeMap: Record<string, { city: string; state: string }> = {
   "500001": { city: "Hyderabad", state: "Telangana" },
 };
 
+type RazorpayResponse = {
+  razorpay_payment_id: string;
+  razorpay_order_id: string;
+  razorpay_signature: string;
+};
+type RazorpayOptions = {
+  key: string;
+  amount: number;
+  currency: string;
+  name: string;
+  description: string;
+  order_id: string;
+  prefill: { name: string; email: string; contact: string };
+  notes?: Record<string, string>;
+  theme?: { color: string };
+  handler: (response: RazorpayResponse) => void | Promise<void>;
+  modal?: { ondismiss?: () => void };
+};
+
+declare global {
+  interface Window {
+    Razorpay?: new (options: RazorpayOptions) => { open: () => void };
+  }
+}
+
 export default function CheckoutPage() {
   const { cart, refresh } = useCart();
   const { user } = useAuth();
@@ -30,8 +56,10 @@ export default function CheckoutPage() {
   const [form, setForm] = useState({ firstName: user?.firstName || "", lastName: user?.lastName || "", email: user?.email || "", phone: user?.phone || "", pincode: "400001", city: "Mumbai", state: "Maharashtra", house: "", street: "", landmark: "", saveAddress: true });
   const [whatsapp, setWhatsapp] = useState(true);
   const [couponApplied, setCouponApplied] = useState(true);
+  const [scriptReady, setScriptReady] = useState(false);
 
   useEffect(() => { setCouponApplied(readPrivilegeApplied()); }, []);
+  useEffect(() => { if (typeof window !== "undefined" && window.Razorpay) setScriptReady(true); }, []);
 
   useEffect(() => { setForm(f => ({ ...f, firstName: user?.firstName || f.firstName, lastName: user?.lastName || f.lastName, email: user?.email || f.email, phone: user?.phone || f.phone })); }, [user]);
   useEffect(() => { api<{ addresses: Address[] }>("/addresses").then(r => { setAddresses(r.addresses); const def = r.addresses.find(a => a.isDefault) || r.addresses[0]; if (def) setSelectedAddress(def.id); }).catch(() => {}); }, []);
@@ -46,35 +74,115 @@ export default function CheckoutPage() {
     setForm(f => ({ ...f, pincode: p, city: match?.city || f.city, state: match?.state || f.state }));
   };
 
+  const resolveAddressId = async () => {
+    if (selectedAddress) return selectedAddress;
+    if (!form.firstName || !form.lastName) throw new Error("Please enter contact details.");
+    if (!form.house || !form.street || !form.pincode || !form.city || !form.state) throw new Error("Please complete the shipping address.");
+    const res = await api<{ address: Address }>("/addresses", {
+      method: "POST",
+      body: {
+        label: "Home",
+        fullName: `${form.firstName} ${form.lastName}`.trim() || "Customer",
+        phone: form.phone || user?.phone || "",
+        house: form.house, street: form.street, landmark: form.landmark || null,
+        city: form.city, state: form.state, pincode: form.pincode, isDefault: form.saveAddress,
+      },
+    });
+    return res.address.id;
+  };
+
   const placeOrder = async () => {
     setError("");
     if (items.length === 0) return setError("Your bag is empty.");
     setLoading(true);
     try {
-      let addressId = selectedAddress;
-      if (!addressId) {
-        if (!form.firstName || !form.lastName) throw new Error("Please enter contact details.");
-        if (!form.house || !form.street || !form.pincode || !form.city || !form.state) throw new Error("Please complete the shipping address.");
-        const res = await api<{ address: Address }>("/addresses", {
+      const addressId = await resolveAddressId();
+
+      // COD keeps the original pending-order flow unchanged.
+      if (payment === "COD") {
+        const res = await api<{ order: { id: string } }>("/orders", {
           method: "POST",
-          body: {
-            label: "Home",
-            fullName: `${form.firstName} ${form.lastName}`.trim() || "Customer",
-            phone: form.phone || user?.phone || "",
-            house: form.house, street: form.street, landmark: form.landmark || null,
-            city: form.city, state: form.state, pincode: form.pincode, isDefault: form.saveAddress,
-          },
+          body: { addressId, paymentMethod: payment, couponCode: couponApplied ? PRIVILEGE_CODE : undefined },
         });
-        addressId = res.address.id;
+        await refresh();
+        router.push(`/order-success/${res.order.id}`);
+        return;
       }
-      // Payment deferred by product decision: create real pending order, no external gateway processing.
-      const res = await api<{ order: { id: string } }>("/orders", { method: "POST", body: { addressId, paymentMethod: payment, couponCode: couponApplied ? PRIVILEGE_CODE : undefined } });
-      await refresh();
-      router.push(`/order-success/${res.order.id}`);
+
+      if (!window.Razorpay) throw new Error("Secure checkout is still loading. Please try again in a moment.");
+
+      // Amount is calculated from the real cart on the server; the client never sends a price.
+      const orderRes = await api<{ orderId: string; amount: number; currency: string; keyId: string }>("/payments/create-order", {
+        method: "POST",
+        body: { addressId, paymentMethod: payment, couponCode: couponApplied ? PRIVILEGE_CODE : undefined },
+      });
+
+      let handled = false;
+      const razorpay = new window.Razorpay({
+        key: orderRes.keyId,
+        amount: orderRes.amount,
+        currency: orderRes.currency,
+        name: "Bayt Al Rawdah",
+        description: `Order ${orderRes.orderId}`,
+        order_id: orderRes.orderId,
+        prefill: {
+          name: `${form.firstName} ${form.lastName}`.trim() || "Customer",
+          email: form.email || user?.email || "",
+          contact: form.phone || user?.phone || "",
+        },
+        notes: { orderId: orderRes.orderId, addressId },
+        theme: { color: "#755a23" },
+        handler: async (response) => {
+          if (handled) return;
+          handled = true;
+          setLoading(true);
+          setError("");
+          try {
+            const verified = await api<{ success: boolean; orderId: string | null; paymentId: string; amount: number }>("/payments/verify", {
+              method: "POST",
+              body: {
+                razorpayOrderId: response.razorpay_order_id,
+                razorpayPaymentId: response.razorpay_payment_id,
+                razorpaySignature: response.razorpay_signature,
+              },
+            });
+            await refresh();
+            const params = new URLSearchParams({
+              paymentId: verified.paymentId,
+              amount: String(verified.amount),
+              ...(verified.orderId ? { orderId: verified.orderId } : {}),
+            });
+            router.push(`/payment-success?${params.toString()}`);
+          } catch (err: unknown) {
+            const message = err instanceof Error ? err.message : "Payment verification failed";
+            router.push(`/payment-failure?${new URLSearchParams({ orderId: orderRes.orderId, reason: "verification_failed", message }).toString()}`);
+          } finally {
+            setLoading(false);
+          }
+        },
+        modal: {
+          ondismiss: () => {
+            if (!handled) {
+              router.push(`/payment-failure?${new URLSearchParams({ orderId: orderRes.orderId, reason: "closed" }).toString()}`);
+            }
+          },
+        },
+      });
+      razorpay.open();
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "Unable to place order");
-    } finally { setLoading(false); }
+      setError(err instanceof Error ? err.message : "Unable to start payment");
+    } finally {
+      setLoading(false);
+    }
   };
+
+  const actionLabel = loading
+    ? "Please wait..."
+    : payment === "COD"
+      ? `Place Order • ${formatINR(total)}`
+      : scriptReady
+        ? `Pay • ${formatINR(total)}`
+        : "Loading secure checkout...";
 
   const paymentOptions: { id: "UPI" | "CARD" | "NETBANKING" | "COD"; title: string; subtitle: string; icon: string; chips?: string[] }[] = [
     { id: "UPI", title: "UPI (GPay, PhonePe, Paytm)", subtitle: "Instant & zero convenience fee", icon: "qr_code_2", chips: ["GPay", "PhonePe", "Paytm"] },
@@ -102,7 +210,7 @@ export default function CheckoutPage() {
           ))}
           <div className="h-px bg-surface-container-high my-1"></div>
           <div className="flex justify-between font-body-sm text-body-sm text-on-surface-variant"><span>Subtotal</span><span className="text-on-surface">{formatINR(subtotal)}</span></div>
-          <div className="flex justify-between font-body-sm text-body-sm text-on-surface-variant"><span>Atelier Discount</span><span className="text-secondary">-{formatINR(discount)}</span></div>
+          <div className="flex justify-between font-body-sm text-body-sm text-on-surface-variant"><span>Discount</span><span className="text-secondary">-{formatINR(discount)}</span></div>
           <div className="flex justify-between font-body-sm text-body-sm text-on-surface-variant"><span>Shipping</span><span className="text-secondary">{shipping === 0 ? "Free" : formatINR(shipping)}</span></div>
           <div className="h-px bg-surface-container-high my-1"></div>
           <div className="flex justify-between items-baseline"><span className="font-title-md text-title-md text-on-surface">Total</span><span className="font-price-lg text-price-lg text-on-surface font-bold">{formatINR(total)}</span></div>
@@ -115,6 +223,11 @@ export default function CheckoutPage() {
   return (
     <PageShell>
       <AuthGuard>
+        <Script
+          src="https://checkout.razorpay.com/v1/checkout.js"
+          strategy="afterInteractive"
+          onLoad={() => setScriptReady(true)}
+        />
         <div className="flex flex-col w-full px-margin md:px-6 lg:px-12 pb-space-xl gap-space-md md:max-w-7xl md:mx-auto md:pt-8">
           <div className="md:hidden"><Summary /></div>
 
@@ -189,18 +302,24 @@ export default function CheckoutPage() {
                     );
                   })}
                 </div>
-                <p className="font-body-sm text-body-sm text-on-surface-variant">Payment gateway integration is deferred for now. Your order will be placed securely with a pending payment status.</p>
+                <p className="font-body-sm text-body-sm text-on-surface-variant">
+                  {payment === "COD"
+                    ? "Your order will be placed with a pending payment status and confirmed on delivery."
+                    : scriptReady
+                      ? "You will be redirected to Razorpay's secure checkout. Your order is created only after payment is captured."
+                      : "Loading secure Razorpay checkout..."}
+                </p>
               </section>
 
               <section className="w-full bg-surface-container-low rounded-xl p-space-sm grid grid-cols-3 gap-space-xs text-center">
-                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">lock</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">256-bit SSL Encrypted</span></div>
-                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">verified</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">100% Authentic</span></div>
-                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">shield_with_heart</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">Secure Checkout</span></div>
+                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">lock</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">Secure Payment</span></div>
+                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">local_shipping</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">Pan-India Delivery</span></div>
+                <div className="flex flex-col items-center gap-space-xs p-space-xs"><span className="material-symbols-outlined text-[20px] text-secondary">fact_check</span><span className="font-label-md text-label-md text-on-surface-variant leading-tight">Order Confirmation</span></div>
               </section>
 
               {error && <p className="font-body text-body-sm text-error">{error}</p>}
-              <button disabled={loading || items.length === 0} className="md:hidden w-full h-12 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-md active:scale-[0.99] transition-transform disabled:opacity-60" id="place-order-btn" onClick={placeOrder} type="button">
-                <span>{loading ? "Placing Order..." : `Place Order • ${formatINR(total)}`}</span>
+              <button disabled={loading || items.length === 0 || (payment !== "COD" && !scriptReady)} className="md:hidden w-full h-12 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-md active:scale-[0.99] transition-transform disabled:opacity-60" id="place-order-btn" onClick={placeOrder} type="button">
+                <span>{actionLabel}</span>
                 <span className="material-symbols-outlined text-[18px] text-secondary-fixed">arrow_forward</span>
               </button>
             </div>
@@ -208,11 +327,11 @@ export default function CheckoutPage() {
             <div className="hidden md:flex md:col-span-5 lg:col-span-4 flex-col gap-space-md sticky top-32">
               <Summary desktop />
               {error && <p className="font-body text-body-sm text-error">{error}</p>}
-              <button disabled={loading || items.length === 0} className="w-full h-12 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-md hover:bg-primary-container active:scale-[0.99] transition-all disabled:opacity-60" onClick={placeOrder} type="button">
-                <span>{loading ? "Placing Order..." : `Place Order • ${formatINR(total)}`}</span>
+              <button disabled={loading || items.length === 0 || (payment !== "COD" && !scriptReady)} className="w-full h-12 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-md hover:bg-primary-container active:scale-[0.99] transition-all disabled:opacity-60" onClick={placeOrder} type="button">
+                <span>{actionLabel}</span>
                 <span className="material-symbols-outlined text-[18px] text-secondary-fixed">arrow_forward</span>
               </button>
-              <p className="font-body-sm text-[11px] text-on-surface-variant text-center">Secure checkout • Order placed with pending payment status</p>
+              <p className="font-body-sm text-[11px] text-on-surface-variant text-center">Secure checkout • {payment === "COD" ? "Pay on delivery" : "Powered by Razorpay"}</p>
             </div>
           </div>
         </div>

@@ -1,12 +1,15 @@
 "use client";
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { api } from "@/lib/api";
+import { getSupabaseBrowserClient } from "@/lib/supabase";
 import { User } from "@/types";
 
 type AuthCtx = {
   user: User | null; token: string | null; loading: boolean;
   login: (email: string, password: string) => Promise<void>;
   register: (data: { email: string; password: string; firstName: string; lastName: string; phone?: string }) => Promise<void>;
+  /** Exchange a verified Supabase access token for the same app JWT used by OTP/password. */
+  googleSignIn: (accessToken: string) => Promise<void>;
   logout: () => Promise<void>; refresh: () => Promise<void>;
 };
 const Ctx = createContext<AuthCtx | null>(null);
@@ -38,11 +41,26 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     const res = await api<{ user: User; token: string }>("/auth/register", { method: "POST", body: JSON.stringify(data), auth: false });
     localStorage.setItem("token", res.token); setToken(res.token); setUser(res.user);
   };
+  const googleSignIn = async (accessToken: string) => {
+    try {
+      const res = await api<{ user: User; token: string }>("/auth/google", {
+        method: "POST",
+        body: JSON.stringify({ accessToken }),
+        auth: false,
+      });
+      localStorage.setItem("token", res.token); setToken(res.token); setUser(res.user);
+    } catch (error) {
+      // Never leave a Supabase session signed in when the app login failed.
+      try { await getSupabaseBrowserClient().auth.signOut(); } catch {}
+      throw error;
+    }
+  };
   const logout = async () => {
     try { await api("/auth/logout", { method: "POST" }); } catch {}
+    try { await getSupabaseBrowserClient().auth.signOut(); } catch {}
     localStorage.removeItem("token"); setToken(null); setUser(null);
   };
 
-  return <Ctx.Provider value={{ user, token, loading, login, register, logout, refresh }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ user, token, loading, login, register, googleSignIn, logout, refresh }}>{children}</Ctx.Provider>;
 }
 export const useAuth = () => { const v = useContext(Ctx); if (!v) throw new Error("useAuth"); return v; };

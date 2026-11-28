@@ -8,7 +8,7 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 
 export const metadata: Metadata = {
   title: "Bayt Al Rawdah",
-  description: "Luxury fragrance e-commerce",
+  description: "Shop seven signature Bayt Al Rawdah perfumes — Flora royale, pure purpose, rose majesty, black majesty, Rawdah intence, Ameer al oud and gold saffron. Browse by note, family and price.",
 };
 
 export const viewport: Viewport = {

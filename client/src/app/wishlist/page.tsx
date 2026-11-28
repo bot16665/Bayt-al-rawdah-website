@@ -18,14 +18,14 @@ export default function WishlistPage() {
         <div className="px-margin md:px-6 lg:px-12 pt-4 md:pt-10 pb-2 md:max-w-7xl md:mx-auto">
           <div className="flex items-baseline justify-between gap-space-xs md:mb-2">
             <div>
-              <span className="hidden md:block font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-semibold mb-1">Patron Selection</span>
-              <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface tracking-tight">Private Reserve</h1>
+              <span className="hidden md:block font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-semibold mb-1">Saved Fragrances</span>
+              <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface tracking-tight">My Wishlist</h1>
             </div>
-            <span className="font-label text-label-md uppercase tracking-wider text-secondary px-2 py-0.5 md:px-3 md:py-1 rounded-full bg-surface-container-high">{items.length} Formulations</span>
+            <span className="font-label text-label-md uppercase tracking-wider text-secondary px-2 py-0.5 md:px-3 md:py-1 rounded-full bg-surface-container-high">{items.length} perfumes</span>
           </div>
           <div className="mt-2 flex items-start gap-space-xs p-3 md:p-4 rounded-lg bg-surface-container-low shadow-sm md:max-w-3xl">
             <span className="material-symbols-outlined text-secondary text-[18px] mt-0.5" style={{fontVariationSettings:"'FILL' 1"}}>workspace_premium</span>
-            <p className="font-body text-body-sm md:text-body-md text-on-surface-variant leading-relaxed">Flacons reserved under your profile. Maceration batches are strictly limited to artisanal seasonal distillations.</p>
+            <p className="font-body text-body-sm md:text-body-md text-on-surface-variant leading-relaxed">Perfumes you have saved for later. Move a fragrance to your cart when you are ready to order.</p>
           </div>
         </div>
 
@@ -57,7 +57,7 @@ export default function WishlistPage() {
               </div>
               <div className="mt-3 pt-2.5 flex items-center gap-2">
                 <button onClick={() => moveToBag(item.productId)} className="w-full h-11 flex items-center justify-center gap-2 rounded-lg bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider shadow-sm active:scale-[0.98] transition-transform hover:bg-primary-container">
-                  <span className="material-symbols-outlined text-[18px] text-secondary-fixed">shopping_bag</span>Move to Bag
+                  <span className="material-symbols-outlined text-[18px] text-secondary-fixed">shopping_bag</span>Move to Cart
                 </button>
               </div>
             </article>
@@ -65,8 +65,8 @@ export default function WishlistPage() {
           {items.length === 0 && (
             <div className="py-12 md:col-span-2 xl:col-span-3 text-center flex flex-col items-center justify-center">
               <div className="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-secondary mb-3"><span className="material-symbols-outlined text-[32px]">favorite</span></div>
-              <h3 className="font-headline text-headline-md text-on-surface mb-1">Your Reserve is Clear</h3>
-              <p className="font-body text-body-md text-on-surface-variant max-w-xs mb-6">No artisanal batches are currently held. Explore our atelier creations.</p>
+              <h3 className="font-headline text-headline-md text-on-surface mb-1">Your wishlist is empty</h3>
+              <p className="font-body text-body-md text-on-surface-variant max-w-xs mb-6">Save fragrances you like from the collection and find them here.</p>
               <Link className="px-space-lg h-12 inline-flex items-center justify-center rounded-lg bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider" href="/collection">Browse Catalog</Link>
             </div>
           )}

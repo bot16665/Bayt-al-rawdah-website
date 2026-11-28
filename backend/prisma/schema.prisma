@@ -3,8 +3,11 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  // Supabase pooler (port 6543). Prisma Client uses this at runtime.
+  url       = env("DATABASE_URL")
+  // Supabase direct connection (port 5432). Prisma Migrate uses this.
+  directUrl = env("DIRECT_URL")
 }
 
 enum Gender {
@@ -52,21 +55,39 @@ enum PaymentStatus {
   REFUNDED
 }
 
+enum AuthProvider {
+  OTP
+  GOOGLE
+  BOTH
+}
+
+enum PaymentGatewayStatus {
+  CREATED
+  PAID
+  FAILED
+  REFUNDED
+}
+
 model User {
-  id        String   @id @default(cuid())
-  email     String   @unique
-  password  String
-  firstName String
-  lastName  String
-  phone     String?
-  avatarUrl String?
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  id            String       @id @default(cuid())
+  email         String       @unique
+  // Always required: Google users receive a random, unknown hash. OTP/password users are unchanged.
+  password      String
+  firstName     String
+  lastName      String
+  phone         String?
+  avatarUrl     String?
+  authProvider  AuthProvider @default(OTP)
+  googleId      String?      @unique
+  emailVerified Boolean      @default(false)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
 
   cart      Cart?
   wishlists Wishlist[]
   addresses Address[]
   orders    Order[]
+  payments  Payment[]
 
   @@map("users")
 }
@@ -157,6 +178,39 @@ model Wishlist {
   @@map("wishlists")
 }
 
+model Payment {
+  id                String               @id @default(cuid())
+  userId            String
+  orderId           String?              @unique
+  razorpayOrderId   String               @unique
+  razorpayPaymentId String?              @unique
+  razorpaySignature String?
+  amount            Int
+  currency          String               @default("INR")
+  status            PaymentGatewayStatus @default(CREATED)
+  receipt           String               @unique
+  notes             Json
+  createdAt         DateTime             @default(now())
+  updatedAt         DateTime             @updatedAt
+
+  user  User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  order Order? @relation(fields: [orderId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@map("payments")
+}
+
+model WebhookEvent {
+  id          String   @id
+  event       String
+  status      String   @default("PROCESSED")
+  processedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  payload     Json
+
+  @@map("webhook_events")
+}
+
 model Address {
   id        String   @id @default(cuid())
   userId    String
@@ -195,9 +249,10 @@ model Order {
   createdAt         DateTime      @default(now())
   updatedAt         DateTime      @updatedAt
 
-  user    User        @relation(fields: [userId], references: [id], onDelete: Cascade)
-  address Address     @relation(fields: [addressId], references: [id])
-  items   OrderItem[]
+  user     User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  address  Address     @relation(fields: [addressId], references: [id])
+  items    OrderItem[]
+  payments Payment[]
 
   @@map("orders")
 }

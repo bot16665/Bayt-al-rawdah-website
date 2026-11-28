@@ -55,14 +55,13 @@ export default async function Home() {
 
       <section className="md:hidden px-margin pb-space-xl">
         <div className="rounded-2xl bg-surface-container-low overflow-hidden shadow-sm">
-          <div className="relative h-52">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/products/ameer_al_oud.png" alt="Ameer al oud fragrance" className="w-full h-full object-cover object-top" />
-            <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent" />
-            <div className="absolute bottom-4 left-4 right-4 text-on-primary">
-              <span className="font-label text-label-md uppercase tracking-[0.18em] text-secondary-fixed font-semibold">Shop by scent</span>
-              <h2 className="font-headline text-headline-md mt-1">Find the note that feels like you.</h2>
+          <div className="relative min-h-[160px] bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-low p-5 flex items-end justify-between gap-3 overflow-hidden">
+            <div className="relative z-10 max-w-[62%]">
+              <span className="font-label text-label-md uppercase tracking-[0.18em] text-secondary font-semibold">Shop by scent</span>
+              <h2 className="font-headline text-headline-md text-primary mt-1">Find the note that feels like you.</h2>
             </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/products/ameer_al_oud.png" alt="Ameer al oud fragrance" className="relative z-10 h-32 w-24 object-contain object-bottom drop-shadow-md shrink-0" />
           </div>
           <div className="grid grid-cols-2">
             {scentFamilies.map(({ slug, label, copy }) => (
@@ -84,24 +83,23 @@ export default async function Home() {
           </div>
           <Link href={`/product/${spotlight?.slug || "ameer-al-oud"}`} className="min-h-[44px] min-w-[44px] flex items-center justify-center font-label text-label-md text-secondary uppercase tracking-wider font-semibold">View</Link>
         </div>
-        <Link href={`/product/${spotlight?.slug || "ameer-al-oud"}`} className="block bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm active:scale-[0.99] transition-transform">
-          <div className="relative h-56 bg-surface-container-low">
+        <Link href={`/product/${spotlight?.slug || "ameer-al-oud"}`} className="flex bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm active:scale-[0.99] transition-transform">
+          <div className="relative w-[40%] shrink-0 self-stretch bg-surface-container-low">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={spotlight?.imageUrl || "/products/ameer_al_oud.png"} alt={spotlight?.name || "Ameer al oud"} className="w-full h-full object-cover object-top" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-            <span className="absolute top-4 left-4 px-2.5 py-1 rounded-full bg-surface/90 backdrop-blur-md text-primary font-label text-[11px] font-bold uppercase tracking-wider shadow-sm">{spotlight?.badge || "Featured"}</span>
+            <img src={spotlight?.imageUrl || "/products/ameer_al_oud.png"} alt={spotlight?.name || "Ameer al oud"} className="absolute inset-0 w-full h-full object-contain p-2" />
+            <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface/90 backdrop-blur-md text-primary font-label text-[11px] font-bold uppercase tracking-wider shadow-sm">{spotlight?.badge || "Featured"}</span>
           </div>
-          <div className="p-4">
-            <div className="flex items-start justify-between gap-3">
-              <div className="min-w-0">
-                <h3 className="font-headline text-headline-md text-primary truncate">{spotlight?.name || "Ameer al oud"}</h3>
-                <p className="font-body text-body-sm text-on-surface-variant mt-1 line-clamp-2">{spotlight?.notes || "Aged Assam Agarwood, Rose, Saffron, Leather, Frankincense"}</p>
-              </div>
-              <span className="font-price-lg text-price-lg text-primary shrink-0">{formatINR(spotlight?.price || 2200)}</span>
+          <div className="flex-1 min-w-0 p-4 flex flex-col justify-between gap-4">
+            <div className="min-w-0">
+              <h3 className="font-headline text-headline-md text-primary leading-snug">{spotlight?.name || "Ameer al oud"}</h3>
+              <p className="font-body text-body-sm text-on-surface-variant mt-2 line-clamp-3">{spotlight?.notes || "Aged Assam Agarwood, Rose, Saffron, Leather, Frankincense"}</p>
             </div>
-            <div className="mt-4 pt-3 border-t border-surface-container flex items-center justify-between">
-              <span className="font-label text-label-md text-on-surface-variant uppercase tracking-wider">{spotlight?.volume || 50} {spotlight?.unit?.toLowerCase() || "ml"} · {spotlight?.gender || "Men"}</span>
-              <span className="inline-flex items-center gap-1 font-label text-label-md text-secondary uppercase tracking-wider font-semibold">View fragrance <span className="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+            <div>
+              <span className="font-price-lg text-price-lg text-primary block">{formatINR(spotlight?.price || 2200)}</span>
+              <div className="mt-3 pt-3 border-t border-surface-container flex items-center justify-between gap-2">
+                <span className="font-label text-label-md text-on-surface-variant uppercase tracking-wider leading-tight">{spotlight?.volume || 50} {spotlight?.unit?.toLowerCase() || "ml"} · {spotlight?.gender || "Men"}</span>
+                <span className="inline-flex items-center gap-0.5 font-label text-label-md text-secondary uppercase tracking-wider font-semibold shrink-0">View <span className="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+              </div>
             </div>
           </div>
         </Link>

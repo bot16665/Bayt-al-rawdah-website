@@ -54,11 +54,11 @@ export default function CollectionPage() {
             <h1 className="font-headline text-headline-lg-mobile text-primary tracking-tight">All Perfumes</h1>
             <p className="font-body text-body-sm text-on-surface-variant max-w-[340px] leading-relaxed">Browse all seven Bayt al Rawdah fragrances. Filter by scent family or search by name, note or description.</p>
           </div>
-          <div className="sticky top-[104px] z-30 -mx-margin px-margin py-3 bg-surface/95 backdrop-blur-md mb-4 flex flex-col gap-3 shadow-[0_1px_0_rgba(230,222,200,0.45)]">
-            <div className="flex items-center justify-between gap-3">
-              <span className="font-body text-body-sm text-on-surface-variant">Showing <strong className="text-primary font-semibold">{products.length}</strong> perfumes</span>
-              <span className="font-label text-label-md text-secondary uppercase tracking-wider font-semibold">Filter &amp; sort</span>
-            </div>
+          <div className="flex items-center justify-between gap-3 mb-3">
+            <span className="font-body text-body-sm text-on-surface-variant">Showing <strong className="text-primary font-semibold">{loading ? "…" : products.length}</strong> perfumes</span>
+            <span className="font-label text-label-md text-secondary uppercase tracking-wider font-semibold">Filter &amp; sort</span>
+          </div>
+          <div className="sticky top-16 z-30 -mx-margin px-margin py-2.5 bg-surface/95 backdrop-blur-md mb-4 flex flex-col gap-2 shadow-[0_4px_12px_rgba(28,28,28,0.05)]">
             <div className="grid grid-cols-2 gap-2">
               <select aria-label="Filter by scent family" value={category} onChange={e=>setCategory(e.target.value)} className="h-11 w-full min-w-0 px-2 rounded-lg bg-surface-container-low font-label text-label-md text-primary"><option value="">All</option>{categories.map(c=><option key={c.id} value={c.slug}>{c.name}</option>)}</select>
               <select aria-label="Sort perfumes" value={sort} onChange={e=>setSort(e.target.value)} className="h-11 w-full min-w-0 px-2 rounded-lg bg-surface-container-low font-label text-label-md text-primary"><option value="newest">Newest</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option><option value="rating">Highest Rating</option></select>
@@ -79,7 +79,7 @@ export default function CollectionPage() {
                 <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Seven signature fragrances, from soft florals to deep aged agarwood. Filter by scent family or search by perfume name, note or description to find your match.</p>
               </div>
               <div className="flex flex-col items-start md:items-end gap-2 text-right">
-                <div className="flex items-center gap-2 bg-surface px-4 py-2.5 rounded-lg shadow-sm"><span className="material-symbols-outlined text-secondary text-base">verified</span><span className="font-body-sm text-body-sm text-on-surface font-medium">Showing {products.length} perfumes</span></div>
+                <div className="flex items-center gap-2 bg-surface px-4 py-2.5 rounded-lg shadow-sm"><span className="material-symbols-outlined text-secondary text-base">verified</span><span className="font-body-sm text-body-sm text-on-surface font-medium">Showing {loading ? "…" : products.length} perfumes</span></div>
                 <div className="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant mt-1"><span>Sort Arrangement:</span>
                   <select value={sort} onChange={e=>setSort(e.target.value)} className="bg-transparent font-semibold text-primary focus:outline-none cursor-pointer"><option value="newest">Featured order</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option><option value="rating">Highest Rating</option></select>
                 </div>
